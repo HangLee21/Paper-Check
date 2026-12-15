@@ -1,0 +1,47 @@
+{
+  "median_ms": 3.915749999578111,
+  "direct": {
+    "threshold": 0.79,
+    "tp": 62,
+    "fn": 18,
+    "fp": 47,
+    "tn": 33,
+    "precision": 0.5688073394495413,
+    "recall": 0.775,
+    "fpr": 0.5875,
+    "f1": 0.656084656084656
+  },
+  "direct_stress": {
+    "threshold": 0.79,
+    "tp": 49,
+    "fn": 31,
+    "fp": 45,
+    "tn": 35,
+    "precision": 0.5212765957446809,
+    "recall": 0.6125,
+    "fpr": 0.5625,
+    "f1": 0.5632183908045977
+  },
+  "score": {
+    "threshold": 0.94,
+    "tp": 80,
+    "fn": 0,
+    "fp": 0,
+    "tn": 80,
+    "precision": 1.0,
+    "recall": 1.0,
+    "fpr": 0.0,
+    "f1": 1.0
+  },
+  "score_stress": {
+    "threshold": 0.94,
+    "tp": 0,
+    "fn": 80,
+    "fp": 0,
+    "tn": 80,
+    "precision": null,
+    "recall": 0.0,
+    "fpr": 0.0,
+    "f1": 0.0
+  }
+}

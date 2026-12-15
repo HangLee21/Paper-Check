@@ -1,0 +1,1 @@
+English sentence encoder. Xenova/all-MiniLM-L6-v2, ONNX quantized weights and tokenizer from https://huggingface.co/Xenova/all-MiniLM-L6-v2 . Upstream https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2 . Apache-2.0, see LICENSE.txt. Used for passage ranking only.

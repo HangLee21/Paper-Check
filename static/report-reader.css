@@ -1,0 +1,86 @@
+/* Report spread */
+.reportDigest{--drGreen:#21685f;--drRed:#aa412b;--drTint:#e2eee9;--drCard:#fffef9}
+.night .reportDigest{--drGreen:#96d6c7;--drRed:#ffb398;--drTint:#243f40;--drCard:#172b2f}
+#whole>.reportDigest{padding:0;border:0;border-top:2px solid var(--ink);margin:0 0 10px;background:var(--drCard)}
+.auditBoard{display:grid;grid-template-columns:minmax(305px,34%) minmax(0,1fr);border:1px solid var(--border);border-top:none}
+#whole .reportDigest .auditRail{margin:0;display:block;min-width:0;border-right:1px solid var(--border);background:var(--paper)}
+#whole .auditRail>.auditLabel,.auditTop{display:flex;flex-direction:row;align-items:center;justify-content:space-between;min-height:48px;background:none;padding:8px 18px;border:0;border-bottom:1px solid var(--border);font:600 14px system-ui;letter-spacing:.04em;color:var(--drGreen)}
+.auditTop button{padding:4px 9px;font-size:13px;color:var(--drGreen);border:0;background:none}
+.auditRow{position:relative;padding:13px 18px;border-bottom:1px solid var(--border);transition:background .15s}
+.auditRow:last-child{border:0}
+.auditRow:has([aria-pressed=true]),.auditRow:hover{background:var(--drTint);box-shadow:inset 3px 0 var(--drGreen)}
+#whole .auditRow button{position:absolute;inset:0;width:100%;height:100%;border:0;background:transparent!important;border-radius:0}
+.auditRow button:focus-visible{outline:2px solid var(--drGreen);outline-offset:-3px}
+.auditRail .auditRow h3{font-size:17px;line-height:1.4;margin:3px 0}
+.auditRail .auditRow p{font-size:13px;line-height:1.6;margin:0;color:var(--muted)}
+.auditRow small{font:600 12px/1.4 system-ui;color:var(--drRed)}
+.reportStage{min-width:0;overflow-wrap:anywhere}
+.auditContent{padding:14px clamp(16px,2vw,28px) 20px}
+.auditContent .drBody h2{font-size:clamp(19px,1.8vw,26px);margin:5px 0}
+.auditContent .drBody .drChoice{margin-top:0}
+.auditContent .readerGallery{padding:0;margin:0;border:0}
+.auditContent .readerGallery h3{display:none}
+.auditContent .readerGallery>.row{margin:0 0 12px;gap:6px}
+.auditContent .readerGallery select{flex:1;width:100px;padding:7px}
+.auditContent .readerGallery button{padding:7px 11px}
+.auditContent .readerGallery p{font-size:14px;line-height:1.6;margin:7px 0}
+.auditContent .readerPictures{margin:10px 0;gap:10px}
+.auditContent .readerPictures img{max-height:185px;width:100%;object-fit:contain}
+.night .auditContent .readerPictures figcaption{color:#263b3c!important}
+.auditContent .readerPictures figure{min-width:0;padding:6px}
+.auditContent .readerPictures.hasLocation{grid-template-columns:repeat(3,minmax(0,1fr))}
+.auditEmpty{display:block}
+.auditEmpty .auditRail>:is(h3,p){margin:12px 18px}
+#whole .reportDigest>details,#whole>.contextPanel,#whole>#technicalReport>summary{margin:0;border-bottom:1px solid var(--border);background:var(--paper);padding:0 16px}
+#whole .reportDigest>details>summary,#whole>.contextPanel>summary,#whole>#technicalReport>summary{border-top:0;color:var(--ink);font:600 15px/1.5 system-ui;padding-block:14px;cursor:pointer}
+#whole>.contextPanel[open]{padding-bottom:16px}
+@media screen and (min-width:1050px){
+body:has(#case:not([hidden])) #current:not([hidden]){display:flex;align-items:center;gap:10px;padding:8px 12px}
+body:has(#case:not([hidden])) #current>.row:first-child{flex:1;min-width:0;display:grid;grid-template-columns:auto minmax(0,1fr) auto}
+body:has(#case:not([hidden])) #current #reports{width:100%}
+body:has(#case:not([hidden])) #current .linkActions{margin:0;gap:6px}
+body:has(#case:not([hidden])) #current #linkedStatus{display:none}
+#case #reportBar{margin-block:10px}
+#case #whole .reportHero{padding:7px 0 10px;border-top:1px solid var(--border)}
+#case #whole .reportHero h2{font-size:clamp(18px,1.65vw,25px);margin:2px 0 5px}
+}
+@media screen and (max-width:850px){
+.auditBoard{display:flex;flex-direction:column}
+#whole .reportDigest .auditRail{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0;border:0}
+#whole .auditRail>.auditLabel{display:none}
+.auditRow,.auditRow:last-child{padding:10px 12px;border:1px solid var(--border)}
+.auditRow:last-child:nth-child(even){grid-column:1/-1}
+.auditRail .auditRow h3{font-size:15px}
+.auditRail .auditRow p{display:none}
+.auditContent .readerPictures{grid-template-columns:repeat(2,minmax(0,1fr))}
+.auditContent .readerPictures.hasLocation{grid-template-columns:repeat(2,minmax(0,1fr))}
+.auditContent .readerPictures.hasLocation figure:first-child{grid-column:1/-1}
+.auditContent .readerGallery select{flex-basis:100%}
+.auditTop,.auditContent{padding-inline:12px}
+}
+@media print{
+.auditBoard{display:block}
+#whole .reportDigest .auditRail{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0;border:0}
+#whole .auditRail>.auditLabel,.auditRow button,.auditTop button,.auditContent button,.auditContent select,.reportDigest>details{display:none!important}
+.auditRow{padding:7px 10px;break-inside:avoid}
+.auditRail .auditRow p{font-size:11px}
+.auditRail .auditRow h3{font-size:14px}
+.auditContent{padding:10px}
+.auditTop{min-height:26px}
+.auditContent .drBody h2{font-size:17px}
+.auditContent .drBody p{font-size:12px}
+.auditContent .readerPictures img{max-height:110px}
+.auditContent .readerGallery p{font-size:12px}
+.reportStage{break-inside:avoid}
+.reportDigest{print-color-adjust:exact}
+}
+.night #whole .auditContent .readerPictures figcaption{color:#263b3c!important}
+
+.auditMany .auditRow{padding-block:8px}
+.auditMany .auditRow:not(:has([aria-pressed=true])) p{display:none}
+.auditMany .auditRow h3{font-size:15px}
+.auditMany .reportStage{align-self:start;position:sticky;top:0}
+@media(max-width:850px){.auditMany .reportStage{align-self:stretch;position:static}}
+.auditContent .scroll,.drBody .scroll{overflow:auto;max-width:100%}
+.auditContent td,.drBody td{white-space:normal;overflow-wrap:anywhere}
+@media print{.auditMany .reportStage{position:static}.auditMany .auditRow{padding-block:3px}.auditMany .auditRow p{display:block!important;font-size:10px}.auditMany .auditRow h3{font-size:12px}}

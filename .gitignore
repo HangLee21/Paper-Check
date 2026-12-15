@@ -1,0 +1,39 @@
+# Local runtime, downloaded inputs and test output
+__pycache__/
+*.py[cod]
+*.log
+.venv/
+venv/
+.env
+.env.*
+node_modules/
+.playwright-cli/
+.pytest_cache/
+.coverage
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+/output/
+/tmp/
+/validation/
+*.zip
+*.mp4
+!docs/demo.mp4
+
+# Keep local papers, course handouts and workbook caches off GitHub.
+/case/*
+!/case/ioannidis.pdf
+!/case/linked/
+/case/linked/*
+!/case/linked/WO2015085096A1.pdf
+!/case/linked/GSE60716-GPL*_series_matrix.txt.gz
+!/case/linked/s41586-026-10750-x/
+!/case/linked/s41586-026-11259-z/
+/case/linked/*/*
+!/case/linked/*/links.json
+
+# One-off migration scripts from older local builds
+/upgrade.py
+/upgrade6.py
+/v5.py

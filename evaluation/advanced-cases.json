@@ -1,0 +1,4129 @@
+{
+  "seed": 257031,
+  "synthetic": {
+    "seed": 17094,
+    "trials": 200,
+    "flags": {
+      "equalPopulation": 9,
+      "equalSample": 200,
+      "unequalPopulation": 200
+    }
+  },
+  "nature": {
+    "traceLinks": [
+      {
+        "kind": "link",
+        "operation": "比例",
+        "factor": 1.0069555502050678,
+        "error": 2.0286880809042938e-10,
+        "left": {
+          "sheet": "Ex Fig.2k",
+          "book": "41586_2026_11259_MOESM11_ESM.xlsx",
+          "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41586-026-11259-z/MediaObjects/41586_2026_11259_MOESM11_ESM.xlsx",
+          "cells": "B3:B5",
+          "name": "COI1",
+          "values": [
+            1.013203527,
+            1.039111357,
+            1.12402497
+          ],
+          "groups": [
+            "ZH11",
+            "ZH11",
+            "NVR1H-doub-OE#7"
+          ]
+        },
+        "right": {
+          "sheet": "Ex Fig.8e",
+          "book": "41586_2026_11259_MOESM15_ESM.xlsx",
+          "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41586-026-11259-z/MediaObjects/41586_2026_11259_MOESM15_ESM.xlsx",
+          "cells": "C2:C4",
+          "name": "COI1",
+          "values": [
+            1.020250915,
+            1.046338948,
+            1.131843182
+          ],
+          "groups": [
+            "ZH11",
+            "ZH11",
+            "ZH11"
+          ]
+        },
+        "boundary": true
+      }
+    ],
+    "traceWindows": 672,
+    "workbooks": 13,
+    "sheets": [
+      {
+        "sheet": "Fig. 1g",
+        "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41586-026-11259-z/MediaObjects/41586_2026_11259_MOESM5_ESM.xlsx",
+        "sha": "d648c42260e91d240c2887711757d9f988424d02fba22bfbfaf5279d4c4101bd",
+        "advanced": {
+          "items": [],
+          "checked": 0,
+          "pairs": 0,
+          "truncated": false,
+          "seed": 257031
+        },
+        "trace": {
+          "items": [],
+          "fits": [],
+          "limited": false
+        },
+        "groups": [],
+        "tests": [
+          {
+            "raw": {
+              "label": "2'3'-cAMP",
+              "names": [
+                "intact",
+                "Nv-infested"
+              ],
+              "unit": "μg/g",
+              "values": [
+                [
+                  3.9935,
+                  4.5141,
+                  3.2925
+                ],
+                [
+                  10.91239108,
+                  10.73937959,
+                  10.95259019
+                ]
+              ],
+              "means": [
+                3.9333666666666667,
+                10.868120286666667
+              ],
+              "reported": [
+                3.933,
+                10.87
+              ],
+              "cells": "C2:D4",
+              "calc": 4.276447974719122e-05,
+              "ok": true
+            },
+            "cell": "H2",
+            "stat": "H6",
+            "t": "19.27",
+            "df": 4,
+            "p": 4.3e-05,
+            "calc": 4.274322807040937e-05,
+            "ok": true
+          },
+          {
+            "raw": {
+              "label": "2'3'-cGMP",
+              "names": [
+                "intact",
+                "Nv-infested"
+              ],
+              "unit": "μg/g",
+              "values": [
+                [
+                  3.208085,
+                  3.127411,
+                  2.733478
+                ],
+                [
+                  7.4011,
+                  7.3145,
+                  7.7154
+                ]
+              ],
+              "means": [
+                3.0229913333333336,
+                7.476999999999999
+              ],
+              "reported": [
+                3.023,
+                7.477
+              ],
+              "cells": "C5:D7",
+              "calc": 1.9879475264330573e-05,
+              "ok": true
+            },
+            "cell": "H16",
+            "stat": "H20",
+            "t": "23.37",
+            "df": 4,
+            "p": 2e-05,
+            "calc": 1.987163944084581e-05,
+            "ok": true
+          },
+          {
+            "raw": {
+              "label": "ApG>p",
+              "names": [
+                "intact",
+                "Nv-infested"
+              ],
+              "unit": "ng/g",
+              "values": [
+                [
+                  6.0032,
+                  7.6984,
+                  4.8542
+                ],
+                [
+                  22.64973947,
+                  17.31712302,
+                  14.59208751
+                ]
+              ],
+              "means": [
+                6.185266666666666,
+                18.186316666666666
+              ],
+              "reported": [
+                6.185,
+                18.19
+              ],
+              "cells": "C8:D10",
+              "calc": 0.008722601375736412,
+              "ok": true
+            },
+            "cell": "H30",
+            "stat": "H34",
+            "t": "4.788",
+            "df": 4,
+            "p": 0.0087,
+            "calc": 0.008724310450047904,
+            "ok": true
+          }
+        ]
+      },
+      {
+        "sheet": "Fig. 1h",
+        "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41586-026-11259-z/MediaObjects/41586_2026_11259_MOESM5_ESM.xlsx",
+        "sha": "d648c42260e91d240c2887711757d9f988424d02fba22bfbfaf5279d4c4101bd",
+        "advanced": {
+          "items": [],
+          "checked": 0,
+          "pairs": 0,
+          "truncated": false,
+          "seed": 257031
+        },
+        "trace": {
+          "items": [],
+          "fits": [],
+          "limited": false
+        },
+        "groups": [],
+        "tests": []
+      },
+      {
+        "sheet": "Fig. 1i",
+        "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41586-026-11259-z/MediaObjects/41586_2026_11259_MOESM5_ESM.xlsx",
+        "sha": "d648c42260e91d240c2887711757d9f988424d02fba22bfbfaf5279d4c4101bd",
+        "advanced": {
+          "items": [],
+          "checked": 0,
+          "pairs": 0,
+          "truncated": false,
+          "seed": 257031
+        },
+        "trace": {
+          "items": [],
+          "fits": [],
+          "limited": false
+        },
+        "groups": [],
+        "tests": []
+      },
+      {
+        "sheet": "Fig. 1j",
+        "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41586-026-11259-z/MediaObjects/41586_2026_11259_MOESM5_ESM.xlsx",
+        "sha": "d648c42260e91d240c2887711757d9f988424d02fba22bfbfaf5279d4c4101bd",
+        "advanced": {
+          "items": [],
+          "checked": 0,
+          "pairs": 0,
+          "truncated": false,
+          "seed": 257031
+        },
+        "trace": {
+          "items": [],
+          "fits": [],
+          "limited": false
+        },
+        "groups": [],
+        "tests": []
+      },
+      {
+        "sheet": "Fig. 1k",
+        "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41586-026-11259-z/MediaObjects/41586_2026_11259_MOESM5_ESM.xlsx",
+        "sha": "d648c42260e91d240c2887711757d9f988424d02fba22bfbfaf5279d4c4101bd",
+        "advanced": {
+          "items": [],
+          "checked": 0,
+          "pairs": 0,
+          "truncated": false,
+          "seed": 257031
+        },
+        "trace": {
+          "items": [],
+          "fits": [],
+          "limited": false
+        },
+        "groups": [],
+        "tests": []
+      },
+      {
+        "sheet": "Fig. 1l",
+        "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41586-026-11259-z/MediaObjects/41586_2026_11259_MOESM5_ESM.xlsx",
+        "sha": "d648c42260e91d240c2887711757d9f988424d02fba22bfbfaf5279d4c4101bd",
+        "advanced": {
+          "items": [],
+          "checked": 0,
+          "pairs": 0,
+          "truncated": false,
+          "seed": 257031
+        },
+        "trace": {
+          "items": [],
+          "fits": [],
+          "limited": false
+        },
+        "groups": [],
+        "tests": []
+      },
+      {
+        "sheet": "Fig. 1m",
+        "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41586-026-11259-z/MediaObjects/41586_2026_11259_MOESM5_ESM.xlsx",
+        "sha": "d648c42260e91d240c2887711757d9f988424d02fba22bfbfaf5279d4c4101bd",
+        "advanced": {
+          "items": [],
+          "checked": 0,
+          "pairs": 0,
+          "truncated": false,
+          "seed": 257031
+        },
+        "trace": {
+          "items": [],
+          "fits": [],
+          "limited": false
+        },
+        "groups": [],
+        "tests": []
+      },
+      {
+        "sheet": "Fig. 1n",
+        "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41586-026-11259-z/MediaObjects/41586_2026_11259_MOESM5_ESM.xlsx",
+        "sha": "d648c42260e91d240c2887711757d9f988424d02fba22bfbfaf5279d4c4101bd",
+        "advanced": {
+          "items": [],
+          "checked": 0,
+          "pairs": 0,
+          "truncated": false,
+          "seed": 257031
+        },
+        "trace": {
+          "items": [],
+          "fits": [],
+          "limited": false
+        },
+        "groups": [],
+        "tests": []
+      },
+      {
+        "sheet": "Fig. 2f",
+        "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41586-026-11259-z/MediaObjects/41586_2026_11259_MOESM6_ESM.xlsx",
+        "sha": "0bcfb487f025201db26506e7861169fee13b5dc478bee03c903dd3fbdd7ee805",
+        "advanced": {
+          "items": [],
+          "checked": 0,
+          "pairs": 0,
+          "truncated": false,
+          "seed": 257031
+        },
+        "trace": {
+          "items": [],
+          "fits": [],
+          "limited": false
+        },
+        "groups": [],
+        "tests": []
+      },
+      {
+        "sheet": "Fig. 2g",
+        "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41586-026-11259-z/MediaObjects/41586_2026_11259_MOESM6_ESM.xlsx",
+        "sha": "0bcfb487f025201db26506e7861169fee13b5dc478bee03c903dd3fbdd7ee805",
+        "advanced": {
+          "items": [],
+          "checked": 0,
+          "pairs": 0,
+          "truncated": false,
+          "seed": 257031
+        },
+        "trace": {
+          "items": [],
+          "fits": [],
+          "limited": false
+        },
+        "groups": [],
+        "tests": []
+      },
+      {
+        "sheet": "Fig. 2h",
+        "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41586-026-11259-z/MediaObjects/41586_2026_11259_MOESM6_ESM.xlsx",
+        "sha": "0bcfb487f025201db26506e7861169fee13b5dc478bee03c903dd3fbdd7ee805",
+        "advanced": {
+          "items": [],
+          "checked": 0,
+          "pairs": 0,
+          "truncated": false,
+          "seed": 257031
+        },
+        "trace": {
+          "items": [],
+          "fits": [],
+          "limited": false
+        },
+        "groups": [],
+        "tests": []
+      },
+      {
+        "sheet": "Fig. 2j",
+        "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41586-026-11259-z/MediaObjects/41586_2026_11259_MOESM6_ESM.xlsx",
+        "sha": "0bcfb487f025201db26506e7861169fee13b5dc478bee03c903dd3fbdd7ee805",
+        "advanced": {
+          "items": [],
+          "checked": 0,
+          "pairs": 0,
+          "truncated": false,
+          "seed": 257031
+        },
+        "trace": {
+          "items": [],
+          "fits": [],
+          "limited": false
+        },
+        "groups": [],
+        "tests": []
+      },
+      {
+        "sheet": "Fig. 2k",
+        "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41586-026-11259-z/MediaObjects/41586_2026_11259_MOESM6_ESM.xlsx",
+        "sha": "0bcfb487f025201db26506e7861169fee13b5dc478bee03c903dd3fbdd7ee805",
+        "advanced": {
+          "items": [],
+          "checked": 0,
+          "pairs": 0,
+          "truncated": false,
+          "seed": 257031
+        },
+        "trace": {
+          "items": [],
+          "fits": [],
+          "limited": false
+        },
+        "groups": [],
+        "tests": []
+      },
+      {
+        "sheet": "Fig. 3a",
+        "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41586-026-11259-z/MediaObjects/41586_2026_11259_MOESM7_ESM.xlsx",
+        "sha": "daaee22c4fd0d17bcf2ba3f2a76cdd6e1f1bf76fde963a8f462b026b2c8ea1c9",
+        "advanced": {
+          "items": [],
+          "checked": 0,
+          "pairs": 0,
+          "truncated": false,
+          "seed": 257031
+        },
+        "trace": {
+          "items": [],
+          "fits": [],
+          "limited": false
+        },
+        "groups": [],
+        "tests": []
+      },
+      {
+        "sheet": "Fig. 3b",
+        "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41586-026-11259-z/MediaObjects/41586_2026_11259_MOESM7_ESM.xlsx",
+        "sha": "daaee22c4fd0d17bcf2ba3f2a76cdd6e1f1bf76fde963a8f462b026b2c8ea1c9",
+        "advanced": {
+          "items": [],
+          "checked": 0,
+          "pairs": 0,
+          "truncated": false,
+          "seed": 257031
+        },
+        "trace": {
+          "items": [],
+          "fits": [],
+          "limited": false
+        },
+        "groups": [],
+        "tests": []
+      },
+      {
+        "sheet": "Fig. 3c",
+        "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41586-026-11259-z/MediaObjects/41586_2026_11259_MOESM7_ESM.xlsx",
+        "sha": "daaee22c4fd0d17bcf2ba3f2a76cdd6e1f1bf76fde963a8f462b026b2c8ea1c9",
+        "advanced": {
+          "items": [],
+          "checked": 0,
+          "pairs": 0,
+          "truncated": false,
+          "seed": 257031
+        },
+        "trace": {
+          "items": [],
+          "fits": [],
+          "limited": false
+        },
+        "groups": [],
+        "tests": []
+      },
+      {
+        "sheet": "Fig. 3d",
+        "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41586-026-11259-z/MediaObjects/41586_2026_11259_MOESM7_ESM.xlsx",
+        "sha": "daaee22c4fd0d17bcf2ba3f2a76cdd6e1f1bf76fde963a8f462b026b2c8ea1c9",
+        "advanced": {
+          "items": [],
+          "checked": 0,
+          "pairs": 0,
+          "truncated": false,
+          "seed": 257031
+        },
+        "trace": {
+          "items": [],
+          "fits": [],
+          "limited": false
+        },
+        "groups": [],
+        "tests": []
+      },
+      {
+        "sheet": "Fig. 4d",
+        "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41586-026-11259-z/MediaObjects/41586_2026_11259_MOESM8_ESM.xlsx",
+        "sha": "2e4724f4527c3bf3173ddab9c00371c7f8b1846efbd00e93355053fcfac0936e",
+        "advanced": {
+          "items": [],
+          "checked": 0,
+          "pairs": 0,
+          "truncated": false,
+          "seed": 257031
+        },
+        "trace": {
+          "items": [],
+          "fits": [],
+          "limited": false
+        },
+        "groups": [],
+        "tests": []
+      },
+      {
+        "sheet": "Fig. 4e",
+        "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41586-026-11259-z/MediaObjects/41586_2026_11259_MOESM8_ESM.xlsx",
+        "sha": "2e4724f4527c3bf3173ddab9c00371c7f8b1846efbd00e93355053fcfac0936e",
+        "advanced": {
+          "items": [
+            {
+              "kind": "组间方差",
+              "where": "B2:B13、C2:C13、D2:D13、E2:E13、F2:F13",
+              "sizes": [
+                12,
+                12,
+                12,
+                12,
+                12
+              ],
+              "variance": [
+                1.5596969696969694,
+                4.98909090909091,
+                3.764545454545455,
+                6.544469696969698,
+                5.891742424242423
+              ],
+              "robust": 0.3236809112942209,
+              "observed": 0.23832289580608185,
+              "draws": 19999,
+              "extreme": 2994,
+              "tail": "低",
+              "interval": [
+                0.14913763358493376,
+                0.3727387224541513,
+                0.6868525045507682
+              ],
+              "p": 0.2995,
+              "names": [
+                "ZH11",
+                "NIB1-OE#18",
+                "NIB1-OE#30",
+                "NIB1-KO#9",
+                "NIB1-KO#16"
+              ],
+              "reported": 0.28462,
+              "reportedCell": "I25",
+              "adjusted": 1.0,
+              "flag": false
+            }
+          ],
+          "checked": 5,
+          "pairs": 10,
+          "truncated": false,
+          "seed": 257031
+        },
+        "trace": {
+          "items": [],
+          "fits": [],
+          "limited": false
+        },
+        "groups": [
+          {
+            "cells": "B2:B13",
+            "n": 12,
+            "role": "value",
+            "first": 2,
+            "last": 13,
+            "sample": [
+              12.1,
+              12.9,
+              12.7,
+              13.299999999999999,
+              13.899999999999999,
+              13.4
+            ],
+            "flags": []
+          },
+          {
+            "cells": "C2:C13",
+            "n": 12,
+            "role": "value",
+            "first": 2,
+            "last": 13,
+            "sample": [
+              11.6,
+              11.0,
+              9.4,
+              10.5,
+              11.700000000000001,
+              11.9
+            ],
+            "flags": []
+          },
+          {
+            "cells": "D2:D13",
+            "n": 12,
+            "role": "value",
+            "first": 2,
+            "last": 13,
+            "sample": [
+              12.4,
+              10.9,
+              7.2,
+              9.700000000000001,
+              7.7,
+              6.1000000000000005
+            ],
+            "flags": []
+          },
+          {
+            "cells": "E2:E13",
+            "n": 12,
+            "role": "value",
+            "first": 2,
+            "last": 13,
+            "sample": [
+              20.1,
+              14.4,
+              18.9,
+              16.9,
+              17.8,
+              12.8
+            ],
+            "flags": []
+          },
+          {
+            "cells": "F2:F13",
+            "n": 12,
+            "role": "value",
+            "first": 2,
+            "last": 13,
+            "sample": [
+              17.3,
+              17.9,
+              18.1,
+              14.3,
+              21.4,
+              19.5
+            ],
+            "flags": []
+          }
+        ],
+        "tests": []
+      },
+      {
+        "sheet": "Fig. 4f",
+        "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41586-026-11259-z/MediaObjects/41586_2026_11259_MOESM8_ESM.xlsx",
+        "sha": "2e4724f4527c3bf3173ddab9c00371c7f8b1846efbd00e93355053fcfac0936e",
+        "advanced": {
+          "items": [],
+          "checked": 0,
+          "pairs": 0,
+          "truncated": false,
+          "seed": 257031
+        },
+        "trace": {
+          "items": [],
+          "fits": [],
+          "limited": false
+        },
+        "groups": [],
+        "tests": []
+      },
+      {
+        "sheet": "Fig. 4g",
+        "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41586-026-11259-z/MediaObjects/41586_2026_11259_MOESM8_ESM.xlsx",
+        "sha": "2e4724f4527c3bf3173ddab9c00371c7f8b1846efbd00e93355053fcfac0936e",
+        "advanced": {
+          "items": [],
+          "checked": 0,
+          "pairs": 0,
+          "truncated": false,
+          "seed": 257031
+        },
+        "trace": {
+          "items": [],
+          "fits": [],
+          "limited": false
+        },
+        "groups": [],
+        "tests": []
+      },
+      {
+        "sheet": "Fig. 4h",
+        "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41586-026-11259-z/MediaObjects/41586_2026_11259_MOESM8_ESM.xlsx",
+        "sha": "2e4724f4527c3bf3173ddab9c00371c7f8b1846efbd00e93355053fcfac0936e",
+        "advanced": {
+          "items": [],
+          "checked": 0,
+          "pairs": 0,
+          "truncated": false,
+          "seed": 257031
+        },
+        "trace": {
+          "items": [],
+          "fits": [],
+          "limited": false
+        },
+        "groups": [],
+        "tests": []
+      },
+      {
+        "sheet": "Fig. 4i",
+        "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41586-026-11259-z/MediaObjects/41586_2026_11259_MOESM8_ESM.xlsx",
+        "sha": "2e4724f4527c3bf3173ddab9c00371c7f8b1846efbd00e93355053fcfac0936e",
+        "advanced": {
+          "items": [],
+          "checked": 0,
+          "pairs": 0,
+          "truncated": false,
+          "seed": 257031
+        },
+        "trace": {
+          "items": [],
+          "fits": [],
+          "limited": false
+        },
+        "groups": [],
+        "tests": []
+      },
+      {
+        "sheet": "Fig. 4j",
+        "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41586-026-11259-z/MediaObjects/41586_2026_11259_MOESM8_ESM.xlsx",
+        "sha": "2e4724f4527c3bf3173ddab9c00371c7f8b1846efbd00e93355053fcfac0936e",
+        "advanced": {
+          "items": [
+            {
+              "kind": "组间方差",
+              "where": "B2:B20、C2:C20、D2:D20、E2:E20、F2:F20",
+              "sizes": [
+                19,
+                19,
+                19,
+                19,
+                19
+              ],
+              "variance": [
+                11.665438596491226,
+                19.833859649122804,
+                9.811169590643276,
+                9.932514619883044,
+                25.90286549707602
+              ],
+              "robust": 0.2955203311954003,
+              "observed": 0.37876773099681904,
+              "draws": 19999,
+              "extreme": 5058,
+              "tail": "低",
+              "interval": [
+                0.23392676872871304,
+                0.46718279271318064,
+                0.753663108959541
+              ],
+              "p": 0.5059,
+              "names": [
+                "ZH11",
+                "NIB1-KO",
+                "NIB1/NIB1-KO",
+                "NIB1R49A/NIB1-KO",
+                "NIB1G50A/NIB1-KO"
+              ],
+              "reported": 0.29552,
+              "reportedCell": "G33",
+              "adjusted": 1.0,
+              "flag": false
+            }
+          ],
+          "checked": 5,
+          "pairs": 10,
+          "truncated": false,
+          "seed": 257031
+        },
+        "trace": {
+          "items": [],
+          "fits": [],
+          "limited": false
+        },
+        "groups": [
+          {
+            "cells": "B2:B20",
+            "n": 19,
+            "role": "value",
+            "first": 2,
+            "last": 20,
+            "sample": [
+              11.1,
+              14.0,
+              16.9,
+              10.6,
+              8.7,
+              7.5
+            ],
+            "flags": []
+          },
+          {
+            "cells": "C2:C20",
+            "n": 19,
+            "role": "value",
+            "first": 2,
+            "last": 20,
+            "sample": [
+              24.8,
+              16.0,
+              9.9,
+              9.8,
+              13.5,
+              17.0
+            ],
+            "flags": []
+          },
+          {
+            "cells": "D2:D20",
+            "n": 19,
+            "role": "value",
+            "first": 2,
+            "last": 20,
+            "sample": [
+              12.7,
+              7.1,
+              12.0,
+              5.5,
+              14.8,
+              8.7
+            ],
+            "flags": []
+          },
+          {
+            "cells": "E2:E20",
+            "n": 19,
+            "role": "value",
+            "first": 2,
+            "last": 20,
+            "sample": [
+              12.1,
+              12.5,
+              14.7,
+              11.6,
+              16.5,
+              12.3
+            ],
+            "flags": []
+          },
+          {
+            "cells": "F2:F20",
+            "n": 19,
+            "role": "value",
+            "first": 2,
+            "last": 20,
+            "sample": [
+              13.0,
+              11.0,
+              15.0,
+              22.6,
+              14.5,
+              11.2
+            ],
+            "flags": []
+          }
+        ],
+        "tests": []
+      },
+      {
+        "sheet": "Fig. 4k",
+        "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41586-026-11259-z/MediaObjects/41586_2026_11259_MOESM8_ESM.xlsx",
+        "sha": "2e4724f4527c3bf3173ddab9c00371c7f8b1846efbd00e93355053fcfac0936e",
+        "advanced": {
+          "items": [
+            {
+              "kind": "组间方差",
+              "where": "B2:B24、C2:C25、D2:D26、E2:E23、F2:F21",
+              "sizes": [
+                23,
+                24,
+                25,
+                22,
+                20
+              ],
+              "variance": [
+                3.2177075098814227,
+                16.92601449275362,
+                9.884066666666666,
+                14.717424242424242,
+                27.143447368421054
+              ],
+              "robust": 0.05313358841315828,
+              "observed": 0.11854454101599984,
+              "draws": 19999,
+              "extreme": 3,
+              "tail": "低",
+              "interval": [
+                0.26585718144748677,
+                0.5004402730770202,
+                0.7713594280052584
+              ],
+              "p": 0.0004,
+              "names": [
+                "ZH11",
+                "NIB1-KO",
+                "NIB1/NIB1-KO",
+                "pNIB1::NIB1/NIB1-KO",
+                "NIB1△IDR/NIB1-KO"
+              ],
+              "reported": 0.053134,
+              "reportedCell": "G36",
+              "adjusted": 0.0024000000000000002,
+              "flag": true
+            }
+          ],
+          "checked": 5,
+          "pairs": 2,
+          "truncated": false,
+          "seed": 257031
+        },
+        "trace": {
+          "items": [],
+          "fits": [],
+          "limited": false
+        },
+        "groups": [
+          {
+            "cells": "B2:B24",
+            "n": 23,
+            "role": "value",
+            "first": 2,
+            "last": 24,
+            "sample": [
+              7.7,
+              9.3,
+              9.9,
+              8.4,
+              11.1,
+              7.0
+            ],
+            "flags": []
+          },
+          {
+            "cells": "C2:C25",
+            "n": 24,
+            "role": "value",
+            "first": 2,
+            "last": 25,
+            "sample": [
+              11.9,
+              24.4,
+              14.1,
+              14.3,
+              21.5,
+              12.5
+            ],
+            "flags": []
+          },
+          {
+            "cells": "D2:D26",
+            "n": 25,
+            "role": "value",
+            "first": 2,
+            "last": 26,
+            "sample": [
+              13.3,
+              14.4,
+              8.2,
+              12.3,
+              5.9,
+              13.7
+            ],
+            "flags": []
+          },
+          {
+            "cells": "E2:E23",
+            "n": 22,
+            "role": "value",
+            "first": 2,
+            "last": 23,
+            "sample": [
+              19.0,
+              8.8,
+              16.8,
+              14.1,
+              13.7,
+              9.4
+            ],
+            "flags": []
+          },
+          {
+            "cells": "F2:F21",
+            "n": 20,
+            "role": "value",
+            "first": 2,
+            "last": 21,
+            "sample": [
+              13.3,
+              8.1,
+              13.5,
+              7.8,
+              8.6,
+              8.2
+            ],
+            "flags": []
+          }
+        ],
+        "tests": []
+      },
+      {
+        "sheet": "Fig. 5b",
+        "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41586-026-11259-z/MediaObjects/41586_2026_11259_MOESM9_ESM.xlsx",
+        "sha": "58d6c9e5bf628bdd0719038a921216b8b74d1797ad82378d59105555898ea85f",
+        "advanced": {
+          "items": [],
+          "checked": 0,
+          "pairs": 0,
+          "truncated": false,
+          "seed": 257031
+        },
+        "trace": {
+          "items": [],
+          "fits": [],
+          "limited": false
+        },
+        "groups": [],
+        "tests": []
+      },
+      {
+        "sheet": "Fig. 5c",
+        "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41586-026-11259-z/MediaObjects/41586_2026_11259_MOESM9_ESM.xlsx",
+        "sha": "58d6c9e5bf628bdd0719038a921216b8b74d1797ad82378d59105555898ea85f",
+        "advanced": {
+          "items": [],
+          "checked": 0,
+          "pairs": 0,
+          "truncated": false,
+          "seed": 257031
+        },
+        "trace": {
+          "items": [],
+          "fits": [],
+          "limited": false
+        },
+        "groups": [],
+        "tests": []
+      },
+      {
+        "sheet": "Fig. 5d",
+        "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41586-026-11259-z/MediaObjects/41586_2026_11259_MOESM9_ESM.xlsx",
+        "sha": "58d6c9e5bf628bdd0719038a921216b8b74d1797ad82378d59105555898ea85f",
+        "advanced": {
+          "items": [],
+          "checked": 0,
+          "pairs": 0,
+          "truncated": false,
+          "seed": 257031
+        },
+        "trace": {
+          "items": [],
+          "fits": [],
+          "limited": false
+        },
+        "groups": [],
+        "tests": [
+          {
+            "raw": null,
+            "cell": "B20",
+            "stat": "B24",
+            "t": "5.496",
+            "df": 4,
+            "p": 0.0053,
+            "calc": 0.0053421345341367185,
+            "ok": true
+          },
+          {
+            "raw": null,
+            "cell": "E20",
+            "stat": "E24",
+            "t": "6.136",
+            "df": 4,
+            "p": 0.0036,
+            "calc": 0.0035757981089776006,
+            "ok": true
+          }
+        ]
+      },
+      {
+        "sheet": "Fig. 5e",
+        "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41586-026-11259-z/MediaObjects/41586_2026_11259_MOESM9_ESM.xlsx",
+        "sha": "58d6c9e5bf628bdd0719038a921216b8b74d1797ad82378d59105555898ea85f",
+        "advanced": {
+          "items": [],
+          "checked": 0,
+          "pairs": 0,
+          "truncated": false,
+          "seed": 257031
+        },
+        "trace": {
+          "items": [],
+          "fits": [],
+          "limited": false
+        },
+        "groups": [],
+        "tests": []
+      },
+      {
+        "sheet": "Fig. 5f",
+        "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41586-026-11259-z/MediaObjects/41586_2026_11259_MOESM9_ESM.xlsx",
+        "sha": "58d6c9e5bf628bdd0719038a921216b8b74d1797ad82378d59105555898ea85f",
+        "advanced": {
+          "items": [],
+          "checked": 2,
+          "pairs": 1,
+          "truncated": false,
+          "seed": 257031
+        },
+        "trace": {
+          "items": [],
+          "fits": [],
+          "limited": false
+        },
+        "groups": [
+          {
+            "cells": "B2:B13",
+            "n": 12,
+            "role": "value",
+            "first": 2,
+            "last": 13,
+            "sample": [
+              8.6,
+              8.4,
+              10.4,
+              9.3,
+              11.6,
+              8.9
+            ],
+            "flags": []
+          },
+          {
+            "cells": "C2:C13",
+            "n": 12,
+            "role": "value",
+            "first": 2,
+            "last": 13,
+            "sample": [
+              16.4,
+              17.1,
+              11.2,
+              14.6,
+              12.4,
+              13.5
+            ],
+            "flags": []
+          }
+        ],
+        "tests": [
+          {
+            "raw": null,
+            "cell": "B21",
+            "stat": "B25",
+            "t": "3.805",
+            "df": 22,
+            "p": 0.00097,
+            "calc": 0.0009692543800371567,
+            "ok": true
+          }
+        ]
+      },
+      {
+        "sheet": "Fig. 5g",
+        "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41586-026-11259-z/MediaObjects/41586_2026_11259_MOESM9_ESM.xlsx",
+        "sha": "58d6c9e5bf628bdd0719038a921216b8b74d1797ad82378d59105555898ea85f",
+        "advanced": {
+          "items": [],
+          "checked": 0,
+          "pairs": 0,
+          "truncated": false,
+          "seed": 257031
+        },
+        "trace": {
+          "items": [],
+          "fits": [],
+          "limited": false
+        },
+        "groups": [],
+        "tests": []
+      },
+      {
+        "sheet": "Fig. 5h",
+        "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41586-026-11259-z/MediaObjects/41586_2026_11259_MOESM9_ESM.xlsx",
+        "sha": "58d6c9e5bf628bdd0719038a921216b8b74d1797ad82378d59105555898ea85f",
+        "advanced": {
+          "items": [],
+          "checked": 0,
+          "pairs": 0,
+          "truncated": false,
+          "seed": 257031
+        },
+        "trace": {
+          "items": [],
+          "fits": [],
+          "limited": false
+        },
+        "groups": [],
+        "tests": []
+      },
+      {
+        "sheet": "Fig. 5i",
+        "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41586-026-11259-z/MediaObjects/41586_2026_11259_MOESM9_ESM.xlsx",
+        "sha": "58d6c9e5bf628bdd0719038a921216b8b74d1797ad82378d59105555898ea85f",
+        "advanced": {
+          "items": [],
+          "checked": 0,
+          "pairs": 0,
+          "truncated": false,
+          "seed": 257031
+        },
+        "trace": {
+          "items": [],
+          "fits": [],
+          "limited": false
+        },
+        "groups": [],
+        "tests": []
+      },
+      {
+        "sheet": "Fig. 5j",
+        "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41586-026-11259-z/MediaObjects/41586_2026_11259_MOESM9_ESM.xlsx",
+        "sha": "58d6c9e5bf628bdd0719038a921216b8b74d1797ad82378d59105555898ea85f",
+        "advanced": {
+          "items": [],
+          "checked": 2,
+          "pairs": 1,
+          "truncated": false,
+          "seed": 257031
+        },
+        "trace": {
+          "items": [],
+          "fits": [],
+          "limited": false
+        },
+        "groups": [
+          {
+            "cells": "B2:B13",
+            "n": 12,
+            "role": "value",
+            "first": 2,
+            "last": 13,
+            "sample": [
+              17.0,
+              13.7,
+              12.1,
+              14.9,
+              15.0,
+              6.8
+            ],
+            "flags": []
+          },
+          {
+            "cells": "C2:C13",
+            "n": 12,
+            "role": "value",
+            "first": 2,
+            "last": 13,
+            "sample": [
+              12.5,
+              5.5,
+              5.2,
+              5.8,
+              5.1,
+              3.0
+            ],
+            "flags": []
+          }
+        ],
+        "tests": [
+          {
+            "raw": null,
+            "cell": "B21",
+            "stat": "B25",
+            "t": "4.497",
+            "df": 22,
+            "p": 0.0002,
+            "calc": 0.00017917947549848657,
+            "ok": true
+          },
+          {
+            "raw": null,
+            "cell": "I21",
+            "stat": "I25",
+            "t": "2.710",
+            "df": 20,
+            "p": 0.0135,
+            "calc": 0.013479596961930336,
+            "ok": true
+          }
+        ]
+      },
+      {
+        "sheet": "Fig. 5k",
+        "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41586-026-11259-z/MediaObjects/41586_2026_11259_MOESM9_ESM.xlsx",
+        "sha": "58d6c9e5bf628bdd0719038a921216b8b74d1797ad82378d59105555898ea85f",
+        "advanced": {
+          "items": [],
+          "checked": 2,
+          "pairs": 1,
+          "truncated": false,
+          "seed": 257031
+        },
+        "trace": {
+          "items": [],
+          "fits": [],
+          "limited": false
+        },
+        "groups": [
+          {
+            "cells": "B2:B13",
+            "n": 12,
+            "role": "value",
+            "first": 2,
+            "last": 13,
+            "sample": [
+              10.0,
+              11.0,
+              13.0,
+              16.0,
+              13.0,
+              15.0
+            ],
+            "flags": []
+          },
+          {
+            "cells": "C2:C13",
+            "n": 12,
+            "role": "value",
+            "first": 2,
+            "last": 13,
+            "sample": [
+              7.0,
+              15.0,
+              9.0,
+              11.0,
+              10.0,
+              9.0
+            ],
+            "flags": []
+          }
+        ],
+        "tests": [
+          {
+            "raw": null,
+            "cell": "B21",
+            "stat": "B25",
+            "t": "2.402",
+            "df": 22,
+            "p": 0.0252,
+            "calc": 0.025187494825803562,
+            "ok": true
+          },
+          {
+            "raw": null,
+            "cell": "G21",
+            "stat": "G25",
+            "t": "2.105",
+            "df": 20,
+            "p": 0.0481,
+            "calc": 0.048133553261725984,
+            "ok": true
+          }
+        ]
+      },
+      {
+        "sheet": "Ex Fig.1b",
+        "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41586-026-11259-z/MediaObjects/41586_2026_11259_MOESM10_ESM.xlsx",
+        "sha": "4c37738c299db3b05e64d1e37f14c71714ba3a63dc7a9792579d76304db968dd",
+        "advanced": {
+          "items": [],
+          "checked": 0,
+          "pairs": 0,
+          "truncated": false,
+          "seed": 257031
+        },
+        "trace": {
+          "items": [],
+          "fits": [],
+          "limited": false
+        },
+        "groups": [],
+        "tests": []
+      },
+      {
+        "sheet": "Ex Fig.2a",
+        "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41586-026-11259-z/MediaObjects/41586_2026_11259_MOESM11_ESM.xlsx",
+        "sha": "3449281f0833fe12e92476077cc3325930713bf819092e46800f66b28d2fb887",
+        "advanced": {
+          "items": [],
+          "checked": 0,
+          "pairs": 0,
+          "truncated": false,
+          "seed": 257031
+        },
+        "trace": {
+          "items": [],
+          "fits": [],
+          "limited": false
+        },
+        "groups": [],
+        "tests": []
+      },
+      {
+        "sheet": "Ex Fig.2d",
+        "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41586-026-11259-z/MediaObjects/41586_2026_11259_MOESM11_ESM.xlsx",
+        "sha": "3449281f0833fe12e92476077cc3325930713bf819092e46800f66b28d2fb887",
+        "advanced": {
+          "items": [],
+          "checked": 0,
+          "pairs": 0,
+          "truncated": false,
+          "seed": 257031
+        },
+        "trace": {
+          "items": [],
+          "fits": [],
+          "limited": false
+        },
+        "groups": [],
+        "tests": []
+      },
+      {
+        "sheet": "Ex Fig.2e",
+        "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41586-026-11259-z/MediaObjects/41586_2026_11259_MOESM11_ESM.xlsx",
+        "sha": "3449281f0833fe12e92476077cc3325930713bf819092e46800f66b28d2fb887",
+        "advanced": {
+          "items": [],
+          "checked": 0,
+          "pairs": 0,
+          "truncated": false,
+          "seed": 257031
+        },
+        "trace": {
+          "items": [],
+          "fits": [],
+          "limited": false
+        },
+        "groups": [],
+        "tests": []
+      },
+      {
+        "sheet": "Ex Fig.2h",
+        "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41586-026-11259-z/MediaObjects/41586_2026_11259_MOESM11_ESM.xlsx",
+        "sha": "3449281f0833fe12e92476077cc3325930713bf819092e46800f66b28d2fb887",
+        "advanced": {
+          "items": [
+            {
+              "kind": "组间方差",
+              "where": "A2:A13、B2:B13、C2:C13",
+              "sizes": [
+                12,
+                12,
+                12
+              ],
+              "variance": [
+                15.99878787878788,
+                8.406969696969695,
+                7.448787878787879
+              ],
+              "robust": 0.4005477379110891,
+              "observed": 0.46558451397833167,
+              "draws": 19999,
+              "extreme": 8563,
+              "tail": "低",
+              "interval": [
+                0.18543885342911018,
+                0.5011849028766258,
+                0.8785195471214793
+              ],
+              "p": 0.8564,
+              "names": [
+                "ZH11",
+                "NVR1-OE#2",
+                "NVR1-OE#8"
+              ],
+              "reported": 0.40055,
+              "reportedCell": "K25",
+              "adjusted": 1.0,
+              "flag": false
+            }
+          ],
+          "checked": 3,
+          "pairs": 3,
+          "truncated": false,
+          "seed": 257031
+        },
+        "trace": {
+          "items": [],
+          "fits": [],
+          "limited": false
+        },
+        "groups": [
+          {
+            "cells": "A2:A13",
+            "n": 12,
+            "role": "value",
+            "first": 2,
+            "last": 13,
+            "sample": [
+              19.3,
+              18.0,
+              21.3,
+              19.7,
+              17.6,
+              19.0
+            ],
+            "flags": []
+          },
+          {
+            "cells": "B2:B13",
+            "n": 12,
+            "role": "value",
+            "first": 2,
+            "last": 13,
+            "sample": [
+              5.6,
+              14.1,
+              13.799999999999999,
+              8.6,
+              9.299999999999999,
+              6.4
+            ],
+            "flags": []
+          },
+          {
+            "cells": "C2:C13",
+            "n": 12,
+            "role": "value",
+            "first": 2,
+            "last": 13,
+            "sample": [
+              11.299999999999999,
+              8.200000000000001,
+              6.3,
+              8.1,
+              6.2,
+              15.4
+            ],
+            "flags": []
+          }
+        ],
+        "tests": []
+      },
+      {
+        "sheet": "Ex Fig.2i",
+        "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41586-026-11259-z/MediaObjects/41586_2026_11259_MOESM11_ESM.xlsx",
+        "sha": "3449281f0833fe12e92476077cc3325930713bf819092e46800f66b28d2fb887",
+        "advanced": {
+          "items": [],
+          "checked": 0,
+          "pairs": 0,
+          "truncated": false,
+          "seed": 257031
+        },
+        "trace": {
+          "items": [],
+          "fits": [],
+          "limited": false
+        },
+        "groups": [],
+        "tests": [
+          {
+            "raw": null,
+            "cell": "B14",
+            "stat": "B13",
+            "t": "8.680",
+            "df": 2,
+            "p": 0.013,
+            "calc": 0.013014203352614785,
+            "ok": true
+          },
+          {
+            "raw": null,
+            "cell": "C14",
+            "stat": "C13",
+            "t": "5.099",
+            "df": 2,
+            "p": 0.0364,
+            "calc": 0.036376151750715874,
+            "ok": true
+          }
+        ]
+      },
+      {
+        "sheet": "Ex Fig.2j",
+        "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41586-026-11259-z/MediaObjects/41586_2026_11259_MOESM11_ESM.xlsx",
+        "sha": "3449281f0833fe12e92476077cc3325930713bf819092e46800f66b28d2fb887",
+        "advanced": {
+          "items": [],
+          "checked": 0,
+          "pairs": 0,
+          "truncated": false,
+          "seed": 257031
+        },
+        "trace": {
+          "items": [
+            {
+              "kind": "sum",
+              "cells": "A2:C4",
+              "target": 100,
+              "n": 3,
+              "values": [
+                [
+                  66.67,
+                  16.67,
+                  16.67
+                ],
+                [
+                  62.5,
+                  25.0,
+                  12.5
+                ],
+                [
+                  40.0,
+                  20.0,
+                  40.0
+                ]
+              ],
+              "names": [
+                "ZH11",
+                "#2",
+                "#18"
+              ],
+              "method": "Dunnett"
+            }
+          ],
+          "fits": [],
+          "limited": false
+        },
+        "groups": [],
+        "tests": []
+      },
+      {
+        "sheet": "Ex Fig.2k",
+        "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41586-026-11259-z/MediaObjects/41586_2026_11259_MOESM11_ESM.xlsx",
+        "sha": "3449281f0833fe12e92476077cc3325930713bf819092e46800f66b28d2fb887",
+        "advanced": {
+          "items": [],
+          "checked": 0,
+          "pairs": 0,
+          "truncated": false,
+          "seed": 257031
+        },
+        "trace": {
+          "items": [],
+          "fits": [],
+          "limited": false
+        },
+        "groups": [],
+        "tests": []
+      },
+      {
+        "sheet": "Ex Fig.2l",
+        "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41586-026-11259-z/MediaObjects/41586_2026_11259_MOESM11_ESM.xlsx",
+        "sha": "3449281f0833fe12e92476077cc3325930713bf819092e46800f66b28d2fb887",
+        "advanced": {
+          "items": [],
+          "checked": 0,
+          "pairs": 0,
+          "truncated": false,
+          "seed": 257031
+        },
+        "trace": {
+          "items": [],
+          "fits": [],
+          "limited": false
+        },
+        "groups": [],
+        "tests": []
+      },
+      {
+        "sheet": "Ex Fig.5d",
+        "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41586-026-11259-z/MediaObjects/41586_2026_11259_MOESM12_ESM.xlsx",
+        "sha": "125f71ab35d6c7abf6ad5ac563d519e7febe5d386ee2f60f87b70d760b82e28c",
+        "advanced": {
+          "items": [],
+          "checked": 0,
+          "pairs": 0,
+          "truncated": false,
+          "seed": 257031
+        },
+        "trace": {
+          "items": [
+            {
+              "kind": "curve",
+              "cells": "B2:B16",
+              "axis": "A2:A16",
+              "n": 15,
+              "total": 16,
+              "full": 0.2031988171977282,
+              "limit": 5e-07,
+              "flag": true,
+              "model": "单指数恢复",
+              "error": 4.2012029466409473e-07,
+              "params": [
+                0.7929533520176906,
+                0.0523153873769776
+              ],
+              "x": [
+                0.0,
+                3.29,
+                6.58,
+                9.87,
+                13.16,
+                16.45,
+                19.74,
+                23.03,
+                26.32,
+                29.61,
+                32.9,
+                36.19,
+                39.48,
+                42.77,
+                46.06
+              ],
+              "y": [
+                0.0,
+                0.125382,
+                0.230938,
+                0.319804,
+                0.394618,
+                0.457603,
+                0.510628,
+                0.55527,
+                0.592852,
+                0.624492,
+                0.651129,
+                0.673554,
+                0.692434,
+                0.708328,
+                0.721709
+              ]
+            },
+            {
+              "kind": "curve",
+              "cells": "C2:C16",
+              "axis": "A2:A16",
+              "n": 15,
+              "total": 16,
+              "full": 0.2615934623856031,
+              "limit": 5e-07,
+              "flag": true,
+              "model": "单指数恢复",
+              "error": 4.7583659090744135e-07,
+              "params": [
+                0.8684325527861853,
+                0.09368470621074157
+              ],
+              "x": [
+                0.0,
+                3.29,
+                6.58,
+                9.87,
+                13.16,
+                16.45,
+                19.74,
+                23.03,
+                26.32,
+                29.61,
+                32.9,
+                36.19,
+                39.48,
+                42.77,
+                46.06
+              ],
+              "y": [
+                0.0,
+                0.23035,
+                0.399601,
+                0.523957,
+                0.615329,
+                0.682464,
+                0.731792,
+                0.768036,
+                0.794666,
+                0.814232,
+                0.828609,
+                0.839172,
+                0.846933,
+                0.852636,
+                0.856826
+              ]
+            },
+            {
+              "kind": "curve",
+              "cells": "D2:D16",
+              "axis": "A2:A16",
+              "n": 15,
+              "total": 16,
+              "full": 0.30617596517348533,
+              "limit": 5e-07,
+              "flag": true,
+              "model": "单指数恢复",
+              "error": 4.3744117594890497e-07,
+              "params": [
+                0.7695390904231927,
+                0.14662203366643145
+              ],
+              "x": [
+                0.0,
+                3.29,
+                6.58,
+                9.87,
+                13.16,
+                16.45,
+                19.74,
+                23.03,
+                26.32,
+                29.61,
+                32.9,
+                36.19,
+                39.48,
+                42.77,
+                46.06
+              ],
+              "y": [
+                0.0,
+                0.294496,
+                0.476291,
+                0.588515,
+                0.657791,
+                0.700556,
+                0.726955,
+                0.743252,
+                0.753312,
+                0.759522,
+                0.763355,
+                0.765722,
+                0.767183,
+                0.768084,
+                0.768641
+              ]
+            }
+          ],
+          "fits": [
+            {
+              "kind": "curve",
+              "cells": "B2:B17",
+              "axis": "A2:A17",
+              "n": 16,
+              "total": 16,
+              "full": 0.1643616011100974,
+              "limit": 5e-07,
+              "flag": false,
+              "model": "三次多项式",
+              "error": 0.1643616011100974,
+              "params": []
+            },
+            {
+              "kind": "curve",
+              "cells": "B2:B16",
+              "axis": "A2:A16",
+              "n": 15,
+              "total": 16,
+              "full": 0.2031988171977282,
+              "limit": 5e-07,
+              "flag": true,
+              "model": "单指数恢复",
+              "error": 4.2012029466409473e-07,
+              "params": [
+                0.7929533520176906,
+                0.0523153873769776
+              ]
+            },
+            {
+              "kind": "curve",
+              "cells": "C2:C17",
+              "axis": "A2:A17",
+              "n": 16,
+              "total": 16,
+              "full": 0.18339810677426516,
+              "limit": 5e-07,
+              "flag": false,
+              "model": "二次多项式",
+              "error": 0.18339810677426516,
+              "params": []
+            },
+            {
+              "kind": "curve",
+              "cells": "C2:C16",
+              "axis": "A2:A16",
+              "n": 15,
+              "total": 16,
+              "full": 0.2615934623856031,
+              "limit": 5e-07,
+              "flag": true,
+              "model": "单指数恢复",
+              "error": 4.7583659090744135e-07,
+              "params": [
+                0.8684325527861853,
+                0.09368470621074157
+              ]
+            },
+            {
+              "kind": "curve",
+              "cells": "D2:D17",
+              "axis": "A2:A17",
+              "n": 16,
+              "total": 16,
+              "full": 0.1974098178494743,
+              "limit": 5e-07,
+              "flag": false,
+              "model": "二次多项式",
+              "error": 0.1974098178494743,
+              "params": []
+            },
+            {
+              "kind": "curve",
+              "cells": "D2:D16",
+              "axis": "A2:A16",
+              "n": 15,
+              "total": 16,
+              "full": 0.30617596517348533,
+              "limit": 5e-07,
+              "flag": true,
+              "model": "单指数恢复",
+              "error": 4.3744117594890497e-07,
+              "params": [
+                0.7695390904231927,
+                0.14662203366643145
+              ]
+            }
+          ],
+          "limited": false
+        },
+        "groups": [
+          {
+            "cells": "A2:A17",
+            "n": 16,
+            "role": "time",
+            "first": 2,
+            "last": 17,
+            "sample": [
+              0.0,
+              3.29,
+              6.58,
+              9.87,
+              13.16,
+              16.45
+            ],
+            "flags": [
+              {
+                "kind": "时间顺序回退",
+                "trace": [
+                  {
+                    "cell": "A12",
+                    "value": 32.9
+                  },
+                  {
+                    "cell": "A13",
+                    "value": 36.19
+                  },
+                  {
+                    "cell": "A14",
+                    "value": 39.48
+                  },
+                  {
+                    "cell": "A15",
+                    "value": 42.77
+                  },
+                  {
+                    "cell": "A16",
+                    "value": 46.06
+                  },
+                  {
+                    "cell": "A17",
+                    "value": 45.447
+                  }
+                ],
+                "detail": "A16 到 A17 从 46.06 退到 45.447，全段共 1 处回退。",
+                "why": "核对是否另起一轮测量、记录错位或末行另有含义。"
+              }
+            ],
+            "heading": "Time (s)"
+          },
+          {
+            "cells": "B2:B17",
+            "n": 16,
+            "role": "value",
+            "first": 2,
+            "last": 17,
+            "sample": [
+              0.0,
+              0.125382,
+              0.230938,
+              0.319804,
+              0.394618,
+              0.457603
+            ],
+            "flags": []
+          },
+          {
+            "cells": "C2:C17",
+            "n": 16,
+            "role": "value",
+            "first": 2,
+            "last": 17,
+            "sample": [
+              0.0,
+              0.23035,
+              0.399601,
+              0.523957,
+              0.615329,
+              0.682464
+            ],
+            "flags": []
+          },
+          {
+            "cells": "D2:D17",
+            "n": 16,
+            "role": "value",
+            "first": 2,
+            "last": 17,
+            "sample": [
+              0.0,
+              0.294496,
+              0.476291,
+              0.588515,
+              0.657791,
+              0.700556
+            ],
+            "flags": []
+          }
+        ],
+        "tests": []
+      },
+      {
+        "sheet": "Ex Fig.5f",
+        "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41586-026-11259-z/MediaObjects/41586_2026_11259_MOESM12_ESM.xlsx",
+        "sha": "125f71ab35d6c7abf6ad5ac563d519e7febe5d386ee2f60f87b70d760b82e28c",
+        "advanced": {
+          "items": [],
+          "checked": 0,
+          "pairs": 0,
+          "truncated": false,
+          "seed": 257031
+        },
+        "trace": {
+          "items": [
+            {
+              "kind": "curve",
+              "cells": "B2:B21",
+              "axis": "A2:A21",
+              "n": 20,
+              "total": 20,
+              "full": 4.915557869633602e-07,
+              "limit": 5e-07,
+              "flag": true,
+              "model": "单指数恢复",
+              "error": 4.915557869633602e-07,
+              "params": [
+                0.8468956930357231,
+                1.147590641972645
+              ],
+              "x": [
+                0.0,
+                0.5,
+                1.0,
+                1.5,
+                2.0,
+                2.5,
+                3.0,
+                3.5,
+                4.0,
+                4.5,
+                5.0,
+                5.5,
+                6.0,
+                6.5,
+                7.0,
+                7.5,
+                8.0,
+                8.5,
+                9.0,
+                9.5
+              ],
+              "y": [
+                0.0,
+                0.369769,
+                0.578091,
+                0.695455,
+                0.761577,
+                0.798828,
+                0.819815,
+                0.831639,
+                0.8383,
+                0.842053,
+                0.844168,
+                0.845359,
+                0.84603,
+                0.846408,
+                0.846621,
+                0.846741,
+                0.846808,
+                0.846847,
+                0.846868,
+                0.84688
+              ]
+            },
+            {
+              "kind": "curve",
+              "cells": "C2:C21",
+              "axis": "A2:A21",
+              "n": 20,
+              "total": 20,
+              "full": 4.093313842323809e-07,
+              "limit": 5e-07,
+              "flag": true,
+              "model": "单指数恢复",
+              "error": 4.093313842323809e-07,
+              "params": [
+                0.6235503813056823,
+                1.2554713123003538
+              ],
+              "x": [
+                0.0,
+                0.5,
+                1.0,
+                1.5,
+                2.0,
+                2.5,
+                3.0,
+                3.5,
+                4.0,
+                4.5,
+                5.0,
+                5.5,
+                6.0,
+                6.5,
+                7.0,
+                7.5,
+                8.0,
+                8.5,
+                9.0,
+                9.5
+              ],
+              "y": [
+                0.0,
+                0.2907,
+                0.445875,
+                0.528707,
+                0.572923,
+                0.596526,
+                0.609125,
+                0.61585,
+                0.61944,
+                0.621356,
+                0.622379,
+                0.622925,
+                0.623217,
+                0.623372,
+                0.623455,
+                0.6235,
+                0.623523,
+                0.623536,
+                0.623543,
+                0.623546
+              ]
+            },
+            {
+              "kind": "curve",
+              "cells": "D2:D21",
+              "axis": "A2:A21",
+              "n": 20,
+              "total": 20,
+              "full": 5.202497876943823e-07,
+              "limit": 5e-07,
+              "flag": true,
+              "model": "单指数恢复",
+              "error": 5.202497876943823e-07,
+              "params": [
+                0.6989369307745699,
+                0.8308212512121461
+              ],
+              "x": [
+                0.0,
+                0.5,
+                1.0,
+                1.5,
+                2.0,
+                2.5,
+                3.0,
+                3.5,
+                4.0,
+                4.5,
+                5.0,
+                5.5,
+                6.0,
+                6.5,
+                7.0,
+                7.5,
+                8.0,
+                8.5,
+                9.0,
+                9.5
+              ],
+              "y": [
+                0.0,
+                0.23759,
+                0.394416,
+                0.497932,
+                0.56626,
+                0.611361,
+                0.641131,
+                0.660781,
+                0.673751,
+                0.682313,
+                0.687964,
+                0.691694,
+                0.694156,
+                0.695781,
+                0.696854,
+                0.697562,
+                0.698029,
+                0.698338,
+                0.698541,
+                0.698676
+              ]
+            }
+          ],
+          "fits": [
+            {
+              "kind": "curve",
+              "cells": "B2:B21",
+              "axis": "A2:A21",
+              "n": 20,
+              "total": 20,
+              "full": 4.915557869633602e-07,
+              "limit": 5e-07,
+              "flag": true,
+              "model": "单指数恢复",
+              "error": 4.915557869633602e-07,
+              "params": [
+                0.8468956930357231,
+                1.147590641972645
+              ]
+            },
+            {
+              "kind": "curve",
+              "cells": "C2:C21",
+              "axis": "A2:A21",
+              "n": 20,
+              "total": 20,
+              "full": 4.093313842323809e-07,
+              "limit": 5e-07,
+              "flag": true,
+              "model": "单指数恢复",
+              "error": 4.093313842323809e-07,
+              "params": [
+                0.6235503813056823,
+                1.2554713123003538
+              ]
+            },
+            {
+              "kind": "curve",
+              "cells": "D2:D21",
+              "axis": "A2:A21",
+              "n": 20,
+              "total": 20,
+              "full": 5.202497876943823e-07,
+              "limit": 5e-07,
+              "flag": true,
+              "model": "单指数恢复",
+              "error": 5.202497876943823e-07,
+              "params": [
+                0.6989369307745699,
+                0.8308212512121461
+              ]
+            }
+          ],
+          "limited": false
+        },
+        "groups": [
+          {
+            "cells": "A2:A21",
+            "n": 20,
+            "role": "time",
+            "first": 2,
+            "last": 21,
+            "sample": [
+              0.0,
+              0.5,
+              1.0,
+              1.5,
+              2.0,
+              2.5
+            ],
+            "flags": [],
+            "heading": "Time (s)"
+          },
+          {
+            "cells": "B2:B21",
+            "n": 20,
+            "role": "value",
+            "first": 2,
+            "last": 21,
+            "sample": [
+              0.0,
+              0.369769,
+              0.578091,
+              0.695455,
+              0.761577,
+              0.798828
+            ],
+            "flags": []
+          },
+          {
+            "cells": "C2:C21",
+            "n": 20,
+            "role": "value",
+            "first": 2,
+            "last": 21,
+            "sample": [
+              0.0,
+              0.2907,
+              0.445875,
+              0.528707,
+              0.572923,
+              0.596526
+            ],
+            "flags": []
+          },
+          {
+            "cells": "D2:D21",
+            "n": 20,
+            "role": "value",
+            "first": 2,
+            "last": 21,
+            "sample": [
+              0.0,
+              0.23759,
+              0.394416,
+              0.497932,
+              0.56626,
+              0.611361
+            ],
+            "flags": []
+          }
+        ],
+        "tests": []
+      },
+      {
+        "sheet": "Ex Fig.5h",
+        "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41586-026-11259-z/MediaObjects/41586_2026_11259_MOESM12_ESM.xlsx",
+        "sha": "125f71ab35d6c7abf6ad5ac563d519e7febe5d386ee2f60f87b70d760b82e28c",
+        "advanced": {
+          "items": [],
+          "checked": 0,
+          "pairs": 0,
+          "truncated": false,
+          "seed": 257031
+        },
+        "trace": {
+          "items": [],
+          "fits": [
+            {
+              "kind": "curve",
+              "cells": "B2:B39",
+              "axis": "A2:A39",
+              "n": 38,
+              "total": 38,
+              "full": 0.11703623999449164,
+              "limit": 5e-06,
+              "flag": false,
+              "model": "单指数恢复",
+              "error": 0.11703623999449164,
+              "params": [
+                1.0085439400249347,
+                0.9816715324292492
+              ]
+            },
+            {
+              "kind": "curve",
+              "cells": "C2:C39",
+              "axis": "A2:A39",
+              "n": 38,
+              "total": 38,
+              "full": 0.09398719495539709,
+              "limit": 5e-06,
+              "flag": false,
+              "model": "单指数恢复",
+              "error": 0.09398719495539709,
+              "params": [
+                0.9832803687193137,
+                1.0412206422452108
+              ]
+            },
+            {
+              "kind": "curve",
+              "cells": "D2:D39",
+              "axis": "A2:A39",
+              "n": 38,
+              "total": 38,
+              "full": 0.09805430831150991,
+              "limit": 5e-06,
+              "flag": false,
+              "model": "单指数恢复",
+              "error": 0.09805430831150991,
+              "params": [
+                1.0100441672747782,
+                0.715706027953929
+              ]
+            }
+          ],
+          "limited": false
+        },
+        "groups": [
+          {
+            "cells": "A2:A39",
+            "n": 38,
+            "role": "time",
+            "first": 2,
+            "last": 39,
+            "sample": [
+              0.0,
+              0.5,
+              1.0,
+              1.5,
+              2.0,
+              2.5
+            ],
+            "flags": [],
+            "heading": "Time (s)"
+          },
+          {
+            "cells": "B2:B39",
+            "n": 38,
+            "role": "value",
+            "first": 2,
+            "last": 39,
+            "sample": [
+              0.0,
+              0.47529,
+              0.71405,
+              0.78606,
+              0.80856,
+              0.87285
+            ],
+            "flags": []
+          },
+          {
+            "cells": "C2:C39",
+            "n": 38,
+            "role": "value",
+            "first": 2,
+            "last": 39,
+            "sample": [
+              0.0,
+              0.41969,
+              0.62809,
+              0.75214,
+              0.85749,
+              0.95096
+            ],
+            "flags": []
+          },
+          {
+            "cells": "D2:D39",
+            "n": 38,
+            "role": "value",
+            "first": 2,
+            "last": 39,
+            "sample": [
+              0.0,
+              0.4019,
+              0.59319,
+              0.69587,
+              0.72473,
+              0.79855
+            ],
+            "flags": []
+          }
+        ],
+        "tests": []
+      },
+      {
+        "sheet": "Ex Fig.5j",
+        "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41586-026-11259-z/MediaObjects/41586_2026_11259_MOESM12_ESM.xlsx",
+        "sha": "125f71ab35d6c7abf6ad5ac563d519e7febe5d386ee2f60f87b70d760b82e28c",
+        "advanced": {
+          "items": [
+            {
+              "kind": "组间方差",
+              "where": "B3:B22、C3:C22、D3:D22",
+              "sizes": [
+                20,
+                20,
+                20
+              ],
+              "variance": [
+                0.10461007794362896,
+                0.43340860106269463,
+                0.15410251699506317
+              ],
+              "robust": 0.03273808621987938,
+              "observed": 0.24136594817714893,
+              "draws": 19999,
+              "extreme": 175,
+              "tail": "低",
+              "interval": [
+                0.2893620182578964,
+                0.5932695634181104,
+                0.9065640208300427
+              ],
+              "p": 0.0176,
+              "names": [
+                "NIB1-YFP",
+                "C3:C22",
+                "D3:D22"
+              ],
+              "reported": 0.032738,
+              "reportedCell": "M34",
+              "adjusted": 0.1056,
+              "flag": false
+            }
+          ],
+          "checked": 3,
+          "pairs": 3,
+          "truncated": false,
+          "seed": 257031
+        },
+        "trace": {
+          "items": [],
+          "fits": [],
+          "limited": false
+        },
+        "groups": [
+          {
+            "cells": "B3:B22",
+            "n": 20,
+            "role": "value",
+            "first": 3,
+            "last": 22,
+            "sample": [
+              1.507914,
+              1.033054,
+              0.674348,
+              0.661313,
+              1.322626,
+              1.424581
+            ],
+            "flags": []
+          },
+          {
+            "cells": "C3:C22",
+            "n": 20,
+            "role": "value",
+            "first": 3,
+            "last": 22,
+            "sample": [
+              2.169227,
+              2.065875,
+              1.879655,
+              1.542365,
+              1.952747,
+              1.739525
+            ],
+            "flags": []
+          },
+          {
+            "cells": "D3:D22",
+            "n": 20,
+            "role": "value",
+            "first": 3,
+            "last": 22,
+            "sample": [
+              1.090549,
+              0.748138,
+              1.321695,
+              1.693669,
+              0.793529,
+              1.182961
+            ],
+            "flags": []
+          }
+        ],
+        "tests": []
+      },
+      {
+        "sheet": "Ex Fig.5k",
+        "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41586-026-11259-z/MediaObjects/41586_2026_11259_MOESM12_ESM.xlsx",
+        "sha": "125f71ab35d6c7abf6ad5ac563d519e7febe5d386ee2f60f87b70d760b82e28c",
+        "advanced": {
+          "items": [
+            {
+              "kind": "间距过齐",
+              "where": "D3:D22",
+              "observed": 1.3155924798413596,
+              "draws": 1999,
+              "extreme": 1935,
+              "tail": "低",
+              "interval": [
+                0.6323437555420455,
+                0.9162008064812768,
+                1.3360666754976906
+              ],
+              "p": 0.968,
+              "adjusted": 0.968,
+              "flag": false
+            },
+            {
+              "kind": "镜像对称",
+              "where": "D3:D22",
+              "observed": 0.2971011561167373,
+              "draws": 1999,
+              "extreme": 1029,
+              "tail": "低",
+              "interval": [
+                0.13100211379026683,
+                0.29198687642657584,
+                0.5687396375858569
+              ],
+              "p": 0.515,
+              "adjusted": 0.515,
+              "flag": false
+            },
+            {
+              "kind": "组间方差",
+              "where": "B3:B22、C3:C22、D3:D22",
+              "sizes": [
+                20,
+                20,
+                20
+              ],
+              "variance": [
+                0.08745365525320788,
+                0.079503050046,
+                0.05833526825516842
+              ],
+              "robust": 0.49419616531962063,
+              "observed": 0.667042081731954,
+              "draws": 19999,
+              "extreme": 6816,
+              "tail": "高",
+              "interval": [
+                0.2893620182578964,
+                0.5932695634181104,
+                0.9065640208300427
+              ],
+              "p": 0.6817,
+              "names": [
+                "Nucleic acid-free NIB1-YFP",
+                "C3:C22",
+                "D3:D22"
+              ],
+              "adjusted": 1.0,
+              "flag": false
+            }
+          ],
+          "checked": 3,
+          "pairs": 3,
+          "truncated": false,
+          "seed": 257031
+        },
+        "trace": {
+          "items": [],
+          "fits": [],
+          "limited": false
+        },
+        "groups": [
+          {
+            "cells": "B3:B22",
+            "n": 20,
+            "role": "value",
+            "first": 3,
+            "last": 22,
+            "sample": [
+              1.532838,
+              1.439902,
+              0.925988,
+              0.969421,
+              0.722986,
+              1.022431
+            ],
+            "flags": []
+          },
+          {
+            "cells": "C3:C22",
+            "n": 20,
+            "role": "value",
+            "first": 3,
+            "last": 22,
+            "sample": [
+              0.867043,
+              0.969421,
+              0.70653,
+              1.167298,
+              0.598621,
+              0.766419
+            ],
+            "flags": []
+          },
+          {
+            "cells": "D3:D22",
+            "n": 20,
+            "role": "value",
+            "first": 3,
+            "last": 22,
+            "sample": [
+              0.754819,
+              1.480098,
+              0.893751,
+              1.105251,
+              1.042394,
+              0.922886
+            ],
+            "flags": []
+          }
+        ],
+        "tests": []
+      },
+      {
+        "sheet": "Ex Fig.5m",
+        "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41586-026-11259-z/MediaObjects/41586_2026_11259_MOESM12_ESM.xlsx",
+        "sha": "125f71ab35d6c7abf6ad5ac563d519e7febe5d386ee2f60f87b70d760b82e28c",
+        "advanced": {
+          "items": [],
+          "checked": 0,
+          "pairs": 0,
+          "truncated": false,
+          "seed": 257031
+        },
+        "trace": {
+          "items": [],
+          "fits": [],
+          "limited": false
+        },
+        "groups": [],
+        "tests": [
+          {
+            "raw": null,
+            "cell": "B16",
+            "stat": "B20",
+            "t": "9.871",
+            "df": 8,
+            "p": 9.35417e-06,
+            "calc": 9.351421420106147e-06,
+            "ok": true
+          }
+        ]
+      },
+      {
+        "sheet": "Ex Fig.6a",
+        "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41586-026-11259-z/MediaObjects/41586_2026_11259_MOESM13_ESM.xlsx",
+        "sha": "2d7c996b6b32f9295365f94fdf90903482d0e35f517f5c115a3820e97369fb08",
+        "advanced": {
+          "items": [],
+          "checked": 0,
+          "pairs": 0,
+          "truncated": false,
+          "seed": 257031
+        },
+        "trace": {
+          "items": [],
+          "fits": [],
+          "limited": false
+        },
+        "groups": [],
+        "tests": []
+      },
+      {
+        "sheet": "Ex Fig.6b",
+        "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41586-026-11259-z/MediaObjects/41586_2026_11259_MOESM13_ESM.xlsx",
+        "sha": "2d7c996b6b32f9295365f94fdf90903482d0e35f517f5c115a3820e97369fb08",
+        "advanced": {
+          "items": [],
+          "checked": 0,
+          "pairs": 0,
+          "truncated": false,
+          "seed": 257031
+        },
+        "trace": {
+          "items": [],
+          "fits": [],
+          "limited": false
+        },
+        "groups": [],
+        "tests": []
+      },
+      {
+        "sheet": "Ex Fig.6d",
+        "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41586-026-11259-z/MediaObjects/41586_2026_11259_MOESM13_ESM.xlsx",
+        "sha": "2d7c996b6b32f9295365f94fdf90903482d0e35f517f5c115a3820e97369fb08",
+        "advanced": {
+          "items": [],
+          "checked": 0,
+          "pairs": 0,
+          "truncated": false,
+          "seed": 257031
+        },
+        "trace": {
+          "items": [],
+          "fits": [],
+          "limited": false
+        },
+        "groups": [],
+        "tests": []
+      },
+      {
+        "sheet": "Ex Fig.6e",
+        "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41586-026-11259-z/MediaObjects/41586_2026_11259_MOESM13_ESM.xlsx",
+        "sha": "2d7c996b6b32f9295365f94fdf90903482d0e35f517f5c115a3820e97369fb08",
+        "advanced": {
+          "items": [],
+          "checked": 0,
+          "pairs": 0,
+          "truncated": false,
+          "seed": 257031
+        },
+        "trace": {
+          "items": [],
+          "fits": [],
+          "limited": false
+        },
+        "groups": [],
+        "tests": []
+      },
+      {
+        "sheet": "Ex Fig.6f",
+        "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41586-026-11259-z/MediaObjects/41586_2026_11259_MOESM13_ESM.xlsx",
+        "sha": "2d7c996b6b32f9295365f94fdf90903482d0e35f517f5c115a3820e97369fb08",
+        "advanced": {
+          "items": [],
+          "checked": 0,
+          "pairs": 0,
+          "truncated": false,
+          "seed": 257031
+        },
+        "trace": {
+          "items": [],
+          "fits": [],
+          "limited": false
+        },
+        "groups": [],
+        "tests": [
+          {
+            "raw": null,
+            "cell": "B16",
+            "stat": "B20",
+            "t": "3.753",
+            "df": 12,
+            "p": 0.0028,
+            "calc": 0.0027558555370095572,
+            "ok": true
+          }
+        ]
+      },
+      {
+        "sheet": "Ex Fig.6h",
+        "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41586-026-11259-z/MediaObjects/41586_2026_11259_MOESM13_ESM.xlsx",
+        "sha": "2d7c996b6b32f9295365f94fdf90903482d0e35f517f5c115a3820e97369fb08",
+        "advanced": {
+          "items": [],
+          "checked": 0,
+          "pairs": 0,
+          "truncated": false,
+          "seed": 257031
+        },
+        "trace": {
+          "items": [],
+          "fits": [],
+          "limited": false
+        },
+        "groups": [],
+        "tests": []
+      },
+      {
+        "sheet": "Ex Fig.6i",
+        "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41586-026-11259-z/MediaObjects/41586_2026_11259_MOESM13_ESM.xlsx",
+        "sha": "2d7c996b6b32f9295365f94fdf90903482d0e35f517f5c115a3820e97369fb08",
+        "advanced": {
+          "items": [],
+          "checked": 0,
+          "pairs": 0,
+          "truncated": false,
+          "seed": 257031
+        },
+        "trace": {
+          "items": [],
+          "fits": [],
+          "limited": false
+        },
+        "groups": [],
+        "tests": []
+      },
+      {
+        "sheet": "Ex Fig.6n",
+        "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41586-026-11259-z/MediaObjects/41586_2026_11259_MOESM13_ESM.xlsx",
+        "sha": "2d7c996b6b32f9295365f94fdf90903482d0e35f517f5c115a3820e97369fb08",
+        "advanced": {
+          "items": [],
+          "checked": 0,
+          "pairs": 0,
+          "truncated": false,
+          "seed": 257031
+        },
+        "trace": {
+          "items": [],
+          "fits": [],
+          "limited": false
+        },
+        "groups": [],
+        "tests": []
+      },
+      {
+        "sheet": "Ex Fig.6o",
+        "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41586-026-11259-z/MediaObjects/41586_2026_11259_MOESM13_ESM.xlsx",
+        "sha": "2d7c996b6b32f9295365f94fdf90903482d0e35f517f5c115a3820e97369fb08",
+        "advanced": {
+          "items": [],
+          "checked": 0,
+          "pairs": 0,
+          "truncated": false,
+          "seed": 257031
+        },
+        "trace": {
+          "items": [],
+          "fits": [],
+          "limited": false
+        },
+        "groups": [],
+        "tests": []
+      },
+      {
+        "sheet": "Ex Fig.6q",
+        "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41586-026-11259-z/MediaObjects/41586_2026_11259_MOESM13_ESM.xlsx",
+        "sha": "2d7c996b6b32f9295365f94fdf90903482d0e35f517f5c115a3820e97369fb08",
+        "advanced": {
+          "items": [],
+          "checked": 0,
+          "pairs": 0,
+          "truncated": false,
+          "seed": 257031
+        },
+        "trace": {
+          "items": [],
+          "fits": [],
+          "limited": false
+        },
+        "groups": [],
+        "tests": []
+      },
+      {
+        "sheet": "Ex Fig.7c",
+        "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41586-026-11259-z/MediaObjects/41586_2026_11259_MOESM14_ESM.xlsx",
+        "sha": "9a5c91d0321c998167e154f94989ef13fe412c40b15e2152bbf23fbf647bf140",
+        "advanced": {
+          "items": [],
+          "checked": 0,
+          "pairs": 0,
+          "truncated": false,
+          "seed": 257031
+        },
+        "trace": {
+          "items": [],
+          "fits": [],
+          "limited": false
+        },
+        "groups": [],
+        "tests": []
+      },
+      {
+        "sheet": "Ex Fig.7e",
+        "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41586-026-11259-z/MediaObjects/41586_2026_11259_MOESM14_ESM.xlsx",
+        "sha": "9a5c91d0321c998167e154f94989ef13fe412c40b15e2152bbf23fbf647bf140",
+        "advanced": {
+          "items": [],
+          "checked": 0,
+          "pairs": 0,
+          "truncated": false,
+          "seed": 257031
+        },
+        "trace": {
+          "items": [],
+          "fits": [],
+          "limited": false
+        },
+        "groups": [],
+        "tests": []
+      },
+      {
+        "sheet": "Ex Fig.7f",
+        "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41586-026-11259-z/MediaObjects/41586_2026_11259_MOESM14_ESM.xlsx",
+        "sha": "9a5c91d0321c998167e154f94989ef13fe412c40b15e2152bbf23fbf647bf140",
+        "advanced": {
+          "items": [],
+          "checked": 0,
+          "pairs": 0,
+          "truncated": false,
+          "seed": 257031
+        },
+        "trace": {
+          "items": [],
+          "fits": [],
+          "limited": false
+        },
+        "groups": [],
+        "tests": [
+          {
+            "raw": null,
+            "cell": "B16",
+            "stat": "B15",
+            "t": "7.076",
+            "df": 2,
+            "p": 0.0194,
+            "calc": 0.019393044157470445,
+            "ok": true
+          },
+          {
+            "raw": null,
+            "cell": "C16",
+            "stat": "C15",
+            "t": "6.291",
+            "df": 2,
+            "p": 0.0243,
+            "calc": 0.024348365373182294,
+            "ok": true
+          },
+          {
+            "raw": null,
+            "cell": "F16",
+            "stat": "F15",
+            "t": "4.571",
+            "df": 2,
+            "p": 0.0447,
+            "calc": 0.044677529286316874,
+            "ok": true
+          },
+          {
+            "raw": null,
+            "cell": "G16",
+            "stat": "G15",
+            "t": "10.48",
+            "df": 2,
+            "p": 0.009,
+            "calc": 0.008982454586747256,
+            "ok": true
+          }
+        ]
+      },
+      {
+        "sheet": "Ex Fig.7g",
+        "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41586-026-11259-z/MediaObjects/41586_2026_11259_MOESM14_ESM.xlsx",
+        "sha": "9a5c91d0321c998167e154f94989ef13fe412c40b15e2152bbf23fbf647bf140",
+        "advanced": {
+          "items": [],
+          "checked": 0,
+          "pairs": 0,
+          "truncated": false,
+          "seed": 257031
+        },
+        "trace": {
+          "items": [
+            {
+              "kind": "sum",
+              "cells": "A2:C4",
+              "target": 100,
+              "n": 3,
+              "values": [
+                [
+                  55.55555555555556,
+                  22.22222222222222,
+                  22.22222222222222
+                ],
+                [
+                  60.0,
+                  20.0,
+                  20.0
+                ],
+                [
+                  57.14285714285714,
+                  28.57142857142857,
+                  14.285714285714285
+                ]
+              ],
+              "names": [
+                "ZH11",
+                "NIB1-OE#18",
+                "NIB1-OE#30"
+              ],
+              "method": "Tukey"
+            },
+            {
+              "kind": "sum",
+              "cells": "G2:I4",
+              "target": 100,
+              "n": 3,
+              "values": [
+                [
+                  20.0,
+                  50.0,
+                  30.0
+                ],
+                [
+                  12.5,
+                  37.5,
+                  50.0
+                ],
+                [
+                  11.11111111111111,
+                  55.55555555555556,
+                  33.33333333333333
+                ]
+              ],
+              "names": [
+                "ZH11",
+                "NIB1-KO#9",
+                "NIB1-KO#16"
+              ],
+              "method": "Tukey"
+            }
+          ],
+          "fits": [],
+          "limited": false
+        },
+        "groups": [],
+        "tests": []
+      },
+      {
+        "sheet": "Ex Fig.7h",
+        "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41586-026-11259-z/MediaObjects/41586_2026_11259_MOESM14_ESM.xlsx",
+        "sha": "9a5c91d0321c998167e154f94989ef13fe412c40b15e2152bbf23fbf647bf140",
+        "advanced": {
+          "items": [],
+          "checked": 0,
+          "pairs": 0,
+          "truncated": false,
+          "seed": 257031
+        },
+        "trace": {
+          "items": [],
+          "fits": [],
+          "limited": false
+        },
+        "groups": [],
+        "tests": []
+      },
+      {
+        "sheet": "Ex Fig.8a",
+        "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41586-026-11259-z/MediaObjects/41586_2026_11259_MOESM15_ESM.xlsx",
+        "sha": "51ab773dfe2b919d31b958f8a4ed91ec71532b9ef08139702385d1006a6f0cda",
+        "advanced": {
+          "items": [],
+          "checked": 0,
+          "pairs": 0,
+          "truncated": false,
+          "seed": 257031
+        },
+        "trace": {
+          "items": [],
+          "fits": [],
+          "limited": false
+        },
+        "groups": [],
+        "tests": [
+          {
+            "raw": null,
+            "cell": "B15",
+            "stat": "B14",
+            "t": "10.02",
+            "df": 2,
+            "p": 0.0098,
+            "calc": 0.009813741615423503,
+            "ok": true
+          },
+          {
+            "raw": null,
+            "cell": "C15",
+            "stat": "C14",
+            "t": "2.245",
+            "df": 2,
+            "p": 0.1539,
+            "calc": 0.15388529161167144,
+            "ok": true
+          },
+          {
+            "raw": null,
+            "cell": "F15",
+            "stat": "F14",
+            "t": "6.923",
+            "df": 2,
+            "p": 0.0202,
+            "calc": 0.020233568664260997,
+            "ok": true
+          },
+          {
+            "raw": null,
+            "cell": "G15",
+            "stat": "G14",
+            "t": "8.995",
+            "df": 2,
+            "p": 0.0121,
+            "calc": 0.01213489546510965,
+            "ok": true
+          }
+        ]
+      },
+      {
+        "sheet": "Ex Fig.8b",
+        "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41586-026-11259-z/MediaObjects/41586_2026_11259_MOESM15_ESM.xlsx",
+        "sha": "51ab773dfe2b919d31b958f8a4ed91ec71532b9ef08139702385d1006a6f0cda",
+        "advanced": {
+          "items": [],
+          "checked": 0,
+          "pairs": 0,
+          "truncated": false,
+          "seed": 257031
+        },
+        "trace": {
+          "items": [
+            {
+              "kind": "sum",
+              "cells": "A2:C4",
+              "target": 100,
+              "n": 3,
+              "values": [
+                [
+                  14.29,
+                  57.14,
+                  28.57
+                ],
+                [
+                  33.33,
+                  50.0,
+                  16.67
+                ],
+                [
+                  25.0,
+                  37.5,
+                  37.5
+                ]
+              ],
+              "names": [
+                "ZH11",
+                "NIB1-KO",
+                "NIB1/NIB1-KO"
+              ],
+              "method": "Dunnett"
+            },
+            {
+              "kind": "sum",
+              "cells": "I2:K4",
+              "target": 100,
+              "n": 3,
+              "values": [
+                [
+                  20.0,
+                  40.0,
+                  40.0
+                ],
+                [
+                  22.22222222222222,
+                  44.44444444444444,
+                  33.33333333333333
+                ],
+                [
+                  14.285714285714285,
+                  42.857142857142854,
+                  42.857142857142854
+                ]
+              ],
+              "names": [
+                "ZH11",
+                "NIB1R49A/NIB1-KO",
+                "NIB1G50A/NIB1-KO"
+              ],
+              "method": "Dunnett"
+            }
+          ],
+          "fits": [],
+          "limited": false
+        },
+        "groups": [],
+        "tests": []
+      },
+      {
+        "sheet": "Ex Fig.8c",
+        "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41586-026-11259-z/MediaObjects/41586_2026_11259_MOESM15_ESM.xlsx",
+        "sha": "51ab773dfe2b919d31b958f8a4ed91ec71532b9ef08139702385d1006a6f0cda",
+        "advanced": {
+          "items": [],
+          "checked": 0,
+          "pairs": 0,
+          "truncated": false,
+          "seed": 257031
+        },
+        "trace": {
+          "items": [],
+          "fits": [],
+          "limited": false
+        },
+        "groups": [],
+        "tests": []
+      },
+      {
+        "sheet": "Ex Fig.8d",
+        "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41586-026-11259-z/MediaObjects/41586_2026_11259_MOESM15_ESM.xlsx",
+        "sha": "51ab773dfe2b919d31b958f8a4ed91ec71532b9ef08139702385d1006a6f0cda",
+        "advanced": {
+          "items": [],
+          "checked": 0,
+          "pairs": 0,
+          "truncated": false,
+          "seed": 257031
+        },
+        "trace": {
+          "items": [],
+          "fits": [],
+          "limited": false
+        },
+        "groups": [],
+        "tests": []
+      },
+      {
+        "sheet": "Ex Fig.8e",
+        "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41586-026-11259-z/MediaObjects/41586_2026_11259_MOESM15_ESM.xlsx",
+        "sha": "51ab773dfe2b919d31b958f8a4ed91ec71532b9ef08139702385d1006a6f0cda",
+        "advanced": {
+          "items": [],
+          "checked": 0,
+          "pairs": 0,
+          "truncated": false,
+          "seed": 257031
+        },
+        "trace": {
+          "items": [
+            {
+              "kind": "grid",
+              "cells": "C5:C10",
+              "name": "COI1",
+              "base": 2,
+              "digits": 2,
+              "n": 6,
+              "error": 4.1373737769134777e-10,
+              "groups": [
+                "NIB1G50A-OE#1",
+                "NIB1G50A-OE#2"
+              ],
+              "values": [
+                0.33,
+                0.14,
+                0.03,
+                -0.23,
+                0.01,
+                0.06
+              ]
+            },
+            {
+              "kind": "grid",
+              "cells": "D5:D10",
+              "name": "NPR1",
+              "base": 2,
+              "digits": 2,
+              "n": 6,
+              "error": 2.942091015256665e-15,
+              "groups": [
+                "NIB1G50A-OE#1",
+                "NIB1G50A-OE#2"
+              ],
+              "values": [
+                0.45,
+                0.3,
+                0.37,
+                0.16,
+                0.21,
+                0.13
+              ]
+            }
+          ],
+          "fits": [],
+          "limited": false
+        },
+        "groups": [],
+        "tests": []
+      },
+      {
+        "sheet": "Ex Fig.8h",
+        "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41586-026-11259-z/MediaObjects/41586_2026_11259_MOESM15_ESM.xlsx",
+        "sha": "51ab773dfe2b919d31b958f8a4ed91ec71532b9ef08139702385d1006a6f0cda",
+        "advanced": {
+          "items": [],
+          "checked": 0,
+          "pairs": 0,
+          "truncated": false,
+          "seed": 257031
+        },
+        "trace": {
+          "items": [],
+          "fits": [],
+          "limited": false
+        },
+        "groups": [],
+        "tests": []
+      },
+      {
+        "sheet": "Ex Fig.9i",
+        "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41586-026-11259-z/MediaObjects/41586_2026_11259_MOESM16_ESM.xlsx",
+        "sha": "5bb40eb37c14138140456a3c57560c9e40fcc663e3ea1dff0ff6791181d25508",
+        "advanced": {
+          "items": [],
+          "checked": 0,
+          "pairs": 0,
+          "truncated": false,
+          "seed": 257031
+        },
+        "trace": {
+          "items": [],
+          "fits": [],
+          "limited": false
+        },
+        "groups": [],
+        "tests": [
+          {
+            "raw": null,
+            "cell": "B19",
+            "stat": "B23",
+            "t": "9.414",
+            "df": 4,
+            "p": 0.00071,
+            "calc": 0.0007096940688725608,
+            "ok": true
+          }
+        ]
+      },
+      {
+        "sheet": "Ex Fig.9j",
+        "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41586-026-11259-z/MediaObjects/41586_2026_11259_MOESM16_ESM.xlsx",
+        "sha": "5bb40eb37c14138140456a3c57560c9e40fcc663e3ea1dff0ff6791181d25508",
+        "advanced": {
+          "items": [],
+          "checked": 0,
+          "pairs": 0,
+          "truncated": false,
+          "seed": 257031
+        },
+        "trace": {
+          "items": [],
+          "fits": [],
+          "limited": false
+        },
+        "groups": [],
+        "tests": [
+          {
+            "raw": null,
+            "cell": "B18",
+            "stat": "B22",
+            "t": "23.80",
+            "df": 4,
+            "p": 1.848886e-05,
+            "calc": 1.8482011950781487e-05,
+            "ok": true
+          },
+          {
+            "raw": null,
+            "cell": "C18",
+            "stat": "C22",
+            "t": "14.49",
+            "df": 4,
+            "p": 0.0001,
+            "calc": 0.00013189013047909952,
+            "ok": true
+          },
+          {
+            "raw": null,
+            "cell": "D18",
+            "stat": "D22",
+            "t": "5.921",
+            "df": 4,
+            "p": 0.0041,
+            "calc": 0.004075584423416717,
+            "ok": true
+          }
+        ]
+      },
+      {
+        "sheet": "Ex Fig.9k",
+        "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41586-026-11259-z/MediaObjects/41586_2026_11259_MOESM16_ESM.xlsx",
+        "sha": "5bb40eb37c14138140456a3c57560c9e40fcc663e3ea1dff0ff6791181d25508",
+        "advanced": {
+          "items": [],
+          "checked": 0,
+          "pairs": 0,
+          "truncated": false,
+          "seed": 257031
+        },
+        "trace": {
+          "items": [],
+          "fits": [],
+          "limited": false
+        },
+        "groups": [],
+        "tests": [
+          {
+            "raw": null,
+            "cell": "B12",
+            "stat": "B11",
+            "t": "4.738",
+            "df": 2,
+            "p": 0.0418,
+            "calc": 0.04177462351960951,
+            "ok": true
+          }
+        ]
+      },
+      {
+        "sheet": "Ex Fig.9l",
+        "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41586-026-11259-z/MediaObjects/41586_2026_11259_MOESM16_ESM.xlsx",
+        "sha": "5bb40eb37c14138140456a3c57560c9e40fcc663e3ea1dff0ff6791181d25508",
+        "advanced": {
+          "items": [],
+          "checked": 0,
+          "pairs": 0,
+          "truncated": false,
+          "seed": 257031
+        },
+        "trace": {
+          "items": [
+            {
+              "kind": "sum",
+              "cells": "A2:B4",
+              "target": 100,
+              "n": 3,
+              "values": [
+                [
+                  44.44444,
+                  55.55556
+                ],
+                [
+                  33.33333,
+                  66.66667
+                ],
+                [
+                  40.0,
+                  60.0
+                ]
+              ],
+              "names": [
+                "ZH11",
+                "CR-eds1"
+              ],
+              "method": "Unpaired t test",
+              "alternative": 0.07971277541849117,
+              "df": 2,
+              "reported": 0.0093,
+              "pCell": "B14"
+            }
+          ],
+          "fits": [],
+          "limited": false
+        },
+        "groups": [],
+        "tests": [
+          {
+            "raw": null,
+            "cell": "B14",
+            "stat": "B18",
+            "t": "4.704",
+            "df": 4,
+            "p": 0.0093,
+            "calc": 0.009280843374945388,
+            "ok": true
+          }
+        ]
+      },
+      {
+        "sheet": "Ex Fig.9m",
+        "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41586-026-11259-z/MediaObjects/41586_2026_11259_MOESM16_ESM.xlsx",
+        "sha": "5bb40eb37c14138140456a3c57560c9e40fcc663e3ea1dff0ff6791181d25508",
+        "advanced": {
+          "items": [],
+          "checked": 0,
+          "pairs": 0,
+          "truncated": false,
+          "seed": 257031
+        },
+        "trace": {
+          "items": [],
+          "fits": [],
+          "limited": false
+        },
+        "groups": [],
+        "tests": []
+      },
+      {
+        "sheet": "Ex Fig.9n",
+        "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41586-026-11259-z/MediaObjects/41586_2026_11259_MOESM16_ESM.xlsx",
+        "sha": "5bb40eb37c14138140456a3c57560c9e40fcc663e3ea1dff0ff6791181d25508",
+        "advanced": {
+          "items": [],
+          "checked": 0,
+          "pairs": 0,
+          "truncated": false,
+          "seed": 257031
+        },
+        "trace": {
+          "items": [],
+          "fits": [],
+          "limited": false
+        },
+        "groups": [],
+        "tests": []
+      },
+      {
+        "sheet": "Ex Fig.9r",
+        "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41586-026-11259-z/MediaObjects/41586_2026_11259_MOESM16_ESM.xlsx",
+        "sha": "5bb40eb37c14138140456a3c57560c9e40fcc663e3ea1dff0ff6791181d25508",
+        "advanced": {
+          "items": [],
+          "checked": 0,
+          "pairs": 0,
+          "truncated": false,
+          "seed": 257031
+        },
+        "trace": {
+          "items": [],
+          "fits": [],
+          "limited": false
+        },
+        "groups": [],
+        "tests": []
+      },
+      {
+        "sheet": "Ex Fig.9s",
+        "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41586-026-11259-z/MediaObjects/41586_2026_11259_MOESM16_ESM.xlsx",
+        "sha": "5bb40eb37c14138140456a3c57560c9e40fcc663e3ea1dff0ff6791181d25508",
+        "advanced": {
+          "items": [],
+          "checked": 2,
+          "pairs": 1,
+          "truncated": false,
+          "seed": 257031
+        },
+        "trace": {
+          "items": [],
+          "fits": [],
+          "limited": false
+        },
+        "groups": [
+          {
+            "cells": "A2:A16",
+            "n": 15,
+            "role": "value",
+            "first": 2,
+            "last": 16,
+            "sample": [
+              6.0,
+              5.0,
+              6.0,
+              3.0,
+              7.0,
+              6.0
+            ],
+            "flags": []
+          },
+          {
+            "cells": "B2:B16",
+            "n": 15,
+            "role": "value",
+            "first": 2,
+            "last": 16,
+            "sample": [
+              3.0,
+              4.0,
+              3.0,
+              5.0,
+              2.0,
+              4.0
+            ],
+            "flags": []
+          }
+        ],
+        "tests": [
+          {
+            "raw": null,
+            "cell": "B25",
+            "stat": "B29",
+            "t": "2.464",
+            "df": 28,
+            "p": 0.0202,
+            "calc": 0.020143791358907922,
+            "ok": true
+          }
+        ]
+      },
+      {
+        "sheet": "Ex Fig.10a",
+        "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41586-026-11259-z/MediaObjects/41586_2026_11259_MOESM17_ESM.xlsx",
+        "sha": "11e0ef79dc29ba5ae1746a1f3bbc0b53980b8be2e98564017229e71398572ffa",
+        "advanced": {
+          "items": [],
+          "checked": 0,
+          "pairs": 0,
+          "truncated": false,
+          "seed": 257031
+        },
+        "trace": {
+          "items": [],
+          "fits": [],
+          "limited": false
+        },
+        "groups": [],
+        "tests": []
+      },
+      {
+        "sheet": "Ex Fig.10f",
+        "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41586-026-11259-z/MediaObjects/41586_2026_11259_MOESM17_ESM.xlsx",
+        "sha": "11e0ef79dc29ba5ae1746a1f3bbc0b53980b8be2e98564017229e71398572ffa",
+        "advanced": {
+          "items": [],
+          "checked": 0,
+          "pairs": 0,
+          "truncated": false,
+          "seed": 257031
+        },
+        "trace": {
+          "items": [],
+          "fits": [],
+          "limited": false
+        },
+        "groups": [],
+        "tests": []
+      }
+    ],
+    "window": {
+      "kind": "显著性临界区",
+      "where": "P 值",
+      "n": 29,
+      "below": 1,
+      "above": 0,
+      "significant": 28,
+      "p": null
+    }
+  },
+  "cancer": [
+    {
+      "name": "GSE60716-GPL10558_series_matrix.txt.gz",
+      "sha": "beeb0ce278265194a936edc46ead707960e9a7c935a1229247f394a33bb15e69",
+      "platform": "GPL10558",
+      "simulation": {
+        "pairs": 0,
+        "draws": 0,
+        "seed": 257031,
+        "closest": [
+          "GSM1486235",
+          "GSM1486234"
+        ],
+        "r": 0.8498553656755025
+      },
+      "groups": [],
+      "neighbors": [],
+      "samples": [
+        {
+          "id": "GSM1486232",
+          "title": "MDA-MB-231 cells"
+        },
+        {
+          "id": "GSM1486233",
+          "title": "MCf10A cells treated with MDA-MB-231 exosomes"
+        },
+        {
+          "id": "GSM1486234",
+          "title": "MCF10A cells"
+        },
+        {
+          "id": "GSM1486235",
+          "title": "MCF10A cells treated with MDA-MB-231 exosomes that have a Dicer antibody inside"
+        }
+      ],
+      "flags": [],
+      "used": 47311
+    },
+    {
+      "name": "GSE60716-GPL18578_series_matrix.txt.gz",
+      "sha": "1f1f91bde25c42eeb22e7bf18d6ce779ef4d411b859e7c0346a5183ad84075bf",
+      "platform": "GPL18578",
+      "simulation": {
+        "pairs": 8,
+        "draws": 19999,
+        "seed": 257031,
+        "closest": [
+          "GSM1486237",
+          "GSM1486236"
+        ],
+        "r": 0.9817805455462626,
+        "observed": 0.9015287543754779,
+        "extreme": 0,
+        "tail": "高",
+        "interval": [
+          0.6907407186912853,
+          0.7500637388377952,
+          0.8198640918825272
+        ],
+        "p": 0.0001
+      },
+      "groups": [
+        {
+          "name": "MCF10A cells",
+          "ids": [
+            0,
+            1
+          ]
+        },
+        {
+          "name": "MDA-MB-231 cells",
+          "ids": [
+            2,
+            3
+          ]
+        },
+        {
+          "name": "MCF10A cells + MDA-MB-231 exosomes",
+          "ids": [
+            4,
+            5
+          ]
+        },
+        {
+          "name": "MCF10A exosomes",
+          "ids": [
+            6,
+            7
+          ]
+        },
+        {
+          "name": "MCF10AshDicer exosomes",
+          "ids": [
+            8,
+            9
+          ]
+        },
+        {
+          "name": "MDA-MB-231 exosomes",
+          "ids": [
+            10,
+            11
+          ]
+        },
+        {
+          "name": "MDA-MB-231shDicer exosomes",
+          "ids": [
+            12,
+            13
+          ]
+        },
+        {
+          "name": "MDA-MB-231 exosomes Dicer antibody",
+          "ids": [
+            14,
+            15
+          ]
+        }
+      ],
+      "neighbors": [
+        {
+          "sample": "GSM1486242",
+          "within": "GSM1486243",
+          "other": "GSM1486244",
+          "same": 0.7834,
+          "different": 0.812
+        }
+      ],
+      "samples": [
+        {
+          "id": "GSM1486236",
+          "title": "MCF10A cells_1"
+        },
+        {
+          "id": "GSM1486237",
+          "title": "MCF10A cells_2"
+        },
+        {
+          "id": "GSM1486238",
+          "title": "MDA-MB-231 cells_1"
+        },
+        {
+          "id": "GSM1486239",
+          "title": "MDA-MB-231 cells_2"
+        },
+        {
+          "id": "GSM1486240",
+          "title": "MCF10A cells + MDA-MB-231 exosomes_1"
+        },
+        {
+          "id": "GSM1486241",
+          "title": "MCF10A cells + MDA-MB-231 exosomes_2"
+        },
+        {
+          "id": "GSM1486242",
+          "title": "MCF10A exosomes_1"
+        },
+        {
+          "id": "GSM1486243",
+          "title": "MCF10A exosomes_2"
+        },
+        {
+          "id": "GSM1486244",
+          "title": "MCF10AshDicer exosomes_1"
+        },
+        {
+          "id": "GSM1486245",
+          "title": "MCF10AshDicer exosomes_2"
+        },
+        {
+          "id": "GSM1486246",
+          "title": "MDA-MB-231 exosomes_1"
+        },
+        {
+          "id": "GSM1486247",
+          "title": "MDA-MB-231 exosomes_2"
+        },
+        {
+          "id": "GSM1486248",
+          "title": "MDA-MB-231shDicer exosomes_1"
+        },
+        {
+          "id": "GSM1486249",
+          "title": "MDA-MB-231shDicer exosomes_2"
+        },
+        {
+          "id": "GSM1486250",
+          "title": "MDA-MB-231 exosomes Dicer antibody_1"
+        },
+        {
+          "id": "GSM1486251",
+          "title": "MDA-MB-231 exosomes Dicer antibody_2"
+        }
+      ],
+      "flags": [],
+      "used": 2997
+    },
+    {
+      "name": "GSE60716-GPL19117_series_matrix.txt.gz",
+      "sha": "93a218245f974cde57b7095ebd601ba0e2122f665ff508a094be37e50dd4fb64",
+      "platform": "GPL19117",
+      "simulation": {
+        "pairs": 6,
+        "draws": 19999,
+        "seed": 257031,
+        "closest": [
+          "GSM1486484",
+          "GSM1486483"
+        ],
+        "r": 0.8612977775344813,
+        "observed": 0.7351330186533359,
+        "extreme": 114,
+        "tail": "高",
+        "interval": [
+          0.5944124285994081,
+          0.6211415868358385,
+          0.7203891603868999
+        ],
+        "p": 0.0115
+      },
+      "groups": [
+        {
+          "name": "MCF7 cells",
+          "ids": [
+            0,
+            1
+          ]
+        },
+        {
+          "name": "MCF7 exos",
+          "ids": [
+            2,
+            3
+          ]
+        },
+        {
+          "name": "4T1 exos",
+          "ids": [
+            4,
+            5
+          ]
+        },
+        {
+          "name": "NMuMG exos",
+          "ids": [
+            6,
+            7
+          ]
+        },
+        {
+          "name": "MDA-MB-231 exos",
+          "ids": [
+            8,
+            9
+          ]
+        },
+        {
+          "name": "MCF10A exos",
+          "ids": [
+            10,
+            11
+          ]
+        }
+      ],
+      "neighbors": [
+        {
+          "sample": "GSM1486487",
+          "within": "GSM1486488",
+          "other": "GSM1486491",
+          "same": 0.64758,
+          "different": 0.68248
+        },
+        {
+          "sample": "GSM1486488",
+          "within": "GSM1486487",
+          "other": "GSM1486485",
+          "same": 0.64758,
+          "different": 0.83942
+        },
+        {
+          "sample": "GSM1486489",
+          "within": "GSM1486490",
+          "other": "GSM1486488",
+          "same": 0.67548,
+          "different": 0.70671
+        },
+        {
+          "sample": "GSM1486490",
+          "within": "GSM1486489",
+          "other": "GSM1486493",
+          "same": 0.67548,
+          "different": 0.68808
+        },
+        {
+          "sample": "GSM1486491",
+          "within": "GSM1486492",
+          "other": "GSM1486488",
+          "same": 0.68774,
+          "different": 0.79001
+        },
+        {
+          "sample": "GSM1486492",
+          "within": "GSM1486491",
+          "other": "GSM1486488",
+          "same": 0.68774,
+          "different": 0.71887
+        },
+        {
+          "sample": "GSM1486493",
+          "within": "GSM1486494",
+          "other": "GSM1486491",
+          "same": 0.69504,
+          "different": 0.77061
+        },
+        {
+          "sample": "GSM1486494",
+          "within": "GSM1486493",
+          "other": "GSM1486491",
+          "same": 0.69504,
+          "different": 0.72598
+        }
+      ],
+      "samples": [
+        {
+          "id": "GSM1486483",
+          "title": "MCF7 cells_1"
+        },
+        {
+          "id": "GSM1486484",
+          "title": "MCF7 cells_2"
+        },
+        {
+          "id": "GSM1486485",
+          "title": "MCF7 exos_1"
+        },
+        {
+          "id": "GSM1486486",
+          "title": "MCF7 exos_2"
+        },
+        {
+          "id": "GSM1486487",
+          "title": "4T1 exos_1"
+        },
+        {
+          "id": "GSM1486488",
+          "title": "4T1 exos_2"
+        },
+        {
+          "id": "GSM1486489",
+          "title": "NMuMG exos_1"
+        },
+        {
+          "id": "GSM1486490",
+          "title": "NMuMG exos_2"
+        },
+        {
+          "id": "GSM1486491",
+          "title": "MDA-MB-231 exos_1"
+        },
+        {
+          "id": "GSM1486492",
+          "title": "MDA-MB-231 exos_2"
+        },
+        {
+          "id": "GSM1486493",
+          "title": "MCF10A exos_1"
+        },
+        {
+          "id": "GSM1486494",
+          "title": "MCF10A exos_2"
+        }
+      ],
+      "flags": [],
+      "used": 25065
+    }
+  ]
+}

@@ -1,0 +1,167 @@
+{
+  "sha": "70410fc18481dc77658b17ea036aae10a385acdefb64c37aa294bc4c2175d63d",
+  "bands": [],
+  "cross": [
+    {
+      "extended": [
+        {
+          "kind": "局部形态",
+          "page": 6,
+          "other": 103,
+          "boxes": [
+            [
+              169.66964285714286,
+              179.125,
+              217.66071428571428,
+              24.75
+            ],
+            [
+              667.0,
+              721.2083333333334,
+              171.0,
+              25.375
+            ]
+          ],
+          "direction": "旋转 180°",
+          "score": 0.8942,
+          "texture": 0.864,
+          "detail": 0.8903,
+          "residual": 0.8092,
+          "peaks": 4,
+          "rank": 0.8475,
+          "alternatives": [
+            {
+              "direction": "水平翻转",
+              "rank": 0.8
+            }
+          ],
+          "labels": [
+            "83nt",
+            "tRNA-Val"
+          ]
+        },
+        {
+          "kind": "局部形态",
+          "page": 3,
+          "other": 103,
+          "boxes": [
+            [
+              604.6071428571429,
+              311.0,
+              134.78571428571428,
+              24.0
+            ],
+            [
+              616.0,
+              486.0,
+              195.0,
+              21.0
+            ]
+          ],
+          "direction": "水平翻转",
+          "score": 0.8674,
+          "texture": 0.8616,
+          "detail": 0.837,
+          "residual": 0.7648,
+          "peaks": 5,
+          "rank": 0.8153,
+          "alternatives": [],
+          "labels": [
+            null,
+            "tRNA-Gly"
+          ]
+        }
+      ],
+      "extendedTotal": 2,
+      "extendedTests": 289310,
+      "extendedCapped": true,
+      "laneTests": 3075,
+      "pages": [
+        29,
+        145
+      ],
+      "sha": "5e5fbe30b828c972e818031e2081a9dd57c4f0dd36c6d21e4c7fb024b3732458",
+      "tiles": [
+        200,
+        173
+      ],
+      "tried": 1200,
+      "full": 0,
+      "total": 2,
+      "hits": [
+        {
+          "kind": "连续条带",
+          "page": 3,
+          "other": 103,
+          "boxes": [
+            [
+              599.3214285714286,
+              307,
+              118.92857142857143,
+              32
+            ],
+            [
+              644.375,
+              638,
+              164.5,
+              33
+            ]
+          ],
+          "direction": "水平翻转",
+          "score": 0.9165,
+          "lanes": {
+            "direction": "水平翻转",
+            "scores": [
+              0.867,
+              0.952,
+              0.939,
+              0.958
+            ],
+            "overall": 0.9165
+          },
+          "labels": [
+            null,
+            "tRNA-Ser"
+          ]
+        },
+        {
+          "kind": "条带窗口",
+          "page": 3,
+          "other": 103,
+          "boxes": [
+            [
+              650.8571428571429,
+              311.0,
+              92.5,
+              24.0
+            ],
+            [
+              613.0,
+              402.6666666666667,
+              132.0,
+              25.5
+            ]
+          ],
+          "direction": "水平翻转",
+          "score": 0.9075,
+          "texture": 0.8787,
+          "detail": 0.8885,
+          "lanes": {
+            "direction": "水平翻转",
+            "scores": [
+              0.987,
+              0.921,
+              0.901,
+              0.94
+            ],
+            "overall": 0.9066
+          },
+          "labels": [
+            null,
+            "tRNA-Met"
+          ]
+        }
+      ]
+    }
+  ]
+}

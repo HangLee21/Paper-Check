@@ -1,0 +1,43 @@
+from pathlib import Path
+from playwright.sync_api import sync_playwright
+out=Path('../output/playwright')
+out.mkdir(parents=True,exist_ok=True)
+with sync_playwright() as engine:
+ b=engine.chromium.launch(channel='chrome')
+ p=b.new_page(viewport={'width':1360,'height':960})
+ p.set_default_timeout(60000)
+ failures=[]
+ p.on('pageerror',lambda e: (failures.append(str(e)),print(e)))
+ p.goto('http://127.0.0.1:5178')
+ assert '数字化' not in p.locator('#menu').inner_text()
+ p.click('#exampleXml')
+ p.locator('.brief').wait_for()
+ p.pdf(path=out/'PaperCheck-10.pdf',prefer_css_page_size=True,print_background=True)
+ p.click('#open-numbers')
+ p.wait_for_timeout(600)
+ print(p.locator('#paperNumbers').inner_text())
+ p.screenshot(path=out/'data09.png',full_page=True)
+ assert p.locator('.miniBars i').count()==12
+ assert '统计复算' not in p.locator('#menu').inner_text()
+ p.locator('#checks summary').first.click()
+ p.locator('#methods button').nth(2).click()
+ assert p.locator('#test').is_visible()
+ p.click('#open-plots')
+ p.locator('.pmark').first.wait_for()
+ p.locator('#plots').get_by_text('← 返回数据分析').click()
+ p.click('#sample')
+ p.locator('#output .signalRow').first.wait_for()
+ assert not p.locator('#statDetail table').first.is_visible()
+ p.click('#backNumbers')
+ assert p.locator('#paperNumbers').is_visible()
+ p.set_viewport_size({'width':390,'height':844})
+ p.screenshot(path=out/'mobile09.png',full_page=True)
+ assert p.evaluate('document.documentElement.scrollWidth')<=390
+ p.click('#open-home')
+ p.set_input_files('#files',Path(__file__).resolve().parents[1]/'case'/'ioannidis.pdf')
+ p.wait_for_function("!document.querySelector('main').inert")
+ p.click('#open-numbers')
+ print(p.locator('#paperNumbers').inner_text())
+ assert '9 / 9' in p.locator('#paperNumbers').inner_text()
+ assert not failures,failures
+ b.close()

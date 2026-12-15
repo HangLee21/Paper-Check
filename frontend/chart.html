@@ -1,0 +1,67 @@
+<section id="plots" hidden><button onclick="showPage('numbers')">← 返回数据分析</button><div id="plotApp"></div></section>
+<template id="studioTemplate">
+<div class="row plotTitle"><div><div class="labtag">FIGURE DIGITIZER</div><h1>图表数字化</h1></div>
+<div class="row" v-if="paper">
+<button @click="viewPage" :disabled="!localSrc">查看原页 <ArrowUpRight :size="15"></ArrowUpRight></button>
+<button @click="exportCsv" :disabled="!hasData"><FileDown :size="16"></FileDown>导出 CSV</button>
+<button class="primary" @click="send" :disabled="!hasData"><FileChartColumn :size="16"></FileChartColumn>加入报告</button></div></div>
+<article v-if="!paper" class="noPlot"><ChartColumn :size="42"></ChartColumn><h2>从论文里的图开始</h2><p>上传 PDF 标定坐标，或用图 2A 体验自动识别和手动修正。</p><button class="primary" @click="openExample">体验图 2A</button> <button @click="upload">上传论文</button></article>
+<template v-else>
+<div class="plotBand">
+<div v-if="paper.chart" class="row"><b>图 2A</b><button v-for="(p,i) of paper.chart.plots" :key="i" :class="{chosen:idx===i}" @click="selectExample(i)">{{p.title}}</button></div>
+<label>自选页面 <select aria-label="选择图表页" v-model.number="page" @change="pageLoad(page)"><option v-for="(_,i) in paper.pages" :value="i+1">第 {{i+1}} 页 {{paper.figures.some(f=>f.page===i+1)?' · 有图':''}}</option></select></label>
+<button @click="pageLoad(page)" :disabled="working">重新框选</button>
+</div>
+<div class="digit-grid" v-if="localSrc">
+<article class="digit-board">
+<div class="chartbar"><b>第 {{chart.page}} 页 · {{chart.title}}</b>
+<div class="row">
+<button aria-label="缩小" @click="zoom=Math.max(1,zoom-.5)"><Minus :size="15"></Minus></button>
+<span>{{zoom*100}}%</span><button aria-label="放大" @click="zoom=Math.min(5,zoom+.5)"><Plus :size="15"></Plus></button>
+<button @click="undo" :disabled="!history.length&&!calibrating" title="撤销" aria-label="撤销"><Undo2 :size="16"></Undo2></button>
+<button @click="resetChart" aria-label="重置" title="还原本图"><RefreshCw :size="15"></RefreshCw></button>
+</div></div>
+<div ref="canvas" class="digit-scroll">
+<div class="digit-plane" :style="{width:zoom*100+'%'}" @pointerdown="begin" @keydown="key" :class="{aim:calibrating||mode==='add'}">
+<img :key="localSrc.slice(-100)" ref="img" @load="onLoad" :src="localSrc" draggable="false" alt="当前文献原图，按坐标标定和取点">
+<template v-if="loaded">
+<div v-if="chart.box&&!calibrating" class="region" :style="rect"></div>
+<div v-if="pointA" class="pmark on" :style="pos(...pointA)"></div>
+<template v-if="!calibrating">
+<button v-for="(pt,i) in chart.points" :key="i" class="pmark" :class="{on:selected===i}" :aria-label="'移动 '+pt.label" :style="pos(pt.x,pt.y)" @pointerdown.stop="grab($event,i)" @pointermove="move" @lostpointercapture="dragEnd" @pointerup="dragEnd" @focus="selected=i"><span v-if="selected===i&&ready">{{valueText(chart,pt)}}</span></button>
+</template></template></div></div>
+<div class="plotHint"><Crosshair :size="16"></Crosshair>{{help}}</div>
+<div class="chartbar actionBar">
+<button :class="{chosen:calibrating}" @click="calibrate"><ScanLine :size="16"></ScanLine>坐标校准</button>
+<button :disabled="!ready||calibrating||working||chart.mode==='points'" @click="detect"><ChartColumn :size="16"></ChartColumn>识别柱形</button>
+<button :disabled="!ready||calibrating" :class="{chosen:mode==='add'}" @click="mode=mode==='add'?'move':'add'"><Plus :size="16"></Plus>{{mode==='add'?'结束加点':'手动加点'}}</button>
+</div>
+<div class="alertText" role="status" v-if="message||working">{{working?'读取图表中…':message}}</div>
+<div class="chartbar settings">
+<button @click="showScale=!showScale"><ChevronRight :size="15" :style="{transform:showScale?'rotate(90deg)':''}"></ChevronRight>坐标与单位</button>
+<small v-if="ready">Y {{chart.low}} – {{chart.high}}　·　1 px ≈ {{+step(chart).toPrecision(3)}} {{chart.unit}}</small>
+</div>
+<div v-if="showScale" class="scaleGrid">
+<label>图组名称<input v-model="chart.title"></label>
+<label>读图模式<select v-model="chart.mode"><option value="bars">柱形 / 分类</option><option value="points">散点 / 折线</option></select></label>
+<label>Y 下限<input type="number" step="any" v-model.number="chart.low"></label>
+<label>Y 上限<input type="number" step="any" v-model.number="chart.high"></label>
+<template v-if="chart.mode==='points'"><label>X 下限<input type="number" step="any" v-model.number="chart.x0"></label><label>X 上限<input type="number" step="any" v-model.number="chart.x1"></label></template>
+<label>Y 单位<input v-model="chart.unit" placeholder="可选"></label>
+<small v-if="chart.box&&!ready">请确保上下限是有效数字且上限高于下限。</small>
+</div>
+<p class="caution">适用于线性坐标。自动识别要求浅底、实心竖柱、共用底线。图上读数有像素误差，不等同于实验原始数据；误差线不计入柱高。</p>
+</article>
+<article class="digit-values" @keydown="key">
+<div class="chartbar"><h2>估读值</h2><em>{{chart.points.length}} 个点</em></div>
+<template v-if="hasData">
+<div class="spark"><button v-for="(pt,i) in chart.points" :key="i" @click="selected=i" :class="{lit:selected===i}" :style="{height:Math.max(2,(val(chart,pt)-chart.low)/(chart.high-chart.low)*100)+'%'}" :title="pt.label+' '+valueText(chart,pt)" :aria-label="'选择 '+pt.label"></button></div>
+<div class="readings"><div v-for="(pt,i) in chart.points" class="reading" :class="{lit:selected===i}" @click="selected=i"><input :aria-label="'点名 '+(i+1)" v-model="pt.label" @focus="selected=i"><span v-if="chart.mode==='points'">x {{+xVal(chart,pt).toPrecision(5)}}</span><b>{{valueText(chart,pt)}}</b><button :aria-label="'删除 '+pt.label" @click.stop="remove(i)"><X :size="14"></X></button></div></div>
+<div v-if="selected>=0&&chart.points[selected]" class="nudge"><span>Y 微调 · 1 px</span><button @click="adjust(0,-1)">↑</button><button @click="adjust(0,1)">↓</button></div>
+<button class="forward" @click="analyze"><FileSpreadsheet :size="16"></FileSpreadsheet>送入数据分析 <ArrowUpRight :size="16"></ArrowUpRight></button>
+</template>
+<p v-else>完成坐标校准后，识别柱形或手动标记数据点。折线和散点使用手动模式。</p></article>
+</div>
+<p v-else>{{message||'正在读取图像…'}}</p>
+</template>
+</template>
