@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#103d3a">
+<meta name="description" content="PaperCheck 在线论文核查工作台。导入 PDF、数据表或两张图像，在浏览器中复算统计量、检查重复数列、比较图像。">
+<title>PaperCheck · 论文数据核查</title>
+<link rel="icon" href="mark.svg"><link rel="stylesheet" href="site.css">
+<script defer src="vendor/papaparse.js"></script><script defer src="vendor/jstat.js"></script>
+<script type="module" src="app.js"></script>
+</head>
+<body>
+<header><div class="wrap mast">
+<a class="logo" href="./"><img width="34" height="34" src="mark.svg" alt="">PaperCheck</a>
+<nav><a href="#examples">课堂案例</a><button id="watch"><span aria-hidden="true">▷</span> 演示视频</button><a href="https://github.com/HangLee21/Paper-Check" rel="noopener" target="_blank">GitHub ↗</a></nav>
+</div></header>
+<main class="wrap">
+<section id="hero">
+<div class="intro">
+<small>RESEARCH INTEGRITY　 /　在线工作台</small>
+<h1>论文数据核查</h1>
+<p>复算统计结果，追踪重复读数，比对相似图像。</p>
+<div class="actions"><button class="go" id="pick"><svg width="19" height="19" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 16V3m-6 6 6-6 6 6M4 14v6h16v-6"/></svg>选择文件分析</button><button class="alt" id="try">试用真实数据 <span>→</span></button></div>
+<input id="files" type="file" hidden accept=".pdf,.xlsx,.csv,.tsv,.json,.jpg,.jpeg,.png,.webp" multiple>
+<div class="note">拖入一篇 PDF、一份表格或两张图片<br>文件仅在当前浏览器处理，不上传服务器。</div>
+</div>
+<div class="art"><canvas aria-hidden="true" id="wave"></canvas>
+<div class="artnote"><span>FIG. 01 　 / 　 SIGNAL</span><button id="motion" aria-label="暂停动效">Ⅱ</button></div></div>
+</section>
+<p class="state" id="state" role="status" hidden></p>
+<section id="result" tabindex="-1" hidden>
+<div class="title"><div><small>ANALYSIS　/　浏览器分析</small><h2 id="filename"></h2></div><div class="actions"><button class="alt" id="print">打印 / 保存 PDF</button><button class="alt" id="clear">清除结果</button></div></div>
+<div id="content"></div></section>
+<section id="examples">
+<div class="title"><h2>课堂案例</h2><span>从线索回到原始证据</span></div>
+<div class="cases">
+<article><div class="figure" id="curves"></div><small>01　/　NATURE　·　数据证据</small><h3>不同的实验组，完全相同的读数？</h3><p>用图 5e 的两段原始数据，在浏览器里重算一次，查看重复值的位置。</p>
+<div class="links"><button id="sample">运行分析 →</button><a href="sample.csv" download>下载 CSV</a></div></article>
+<article><div class="figure" id="bands"></div><small>02　/　CANCER CELL　·　图像证据</small><h3>论文与专利的条带为何相似？</h3><p>放大论文第 23 页和专利第 103 页的选区，对照两处标注和图像方向。</p>
+<div class="links"><a href="demos/melo-slides.html" target="_blank" rel="noopener">打开演示 ↗</a><a href="demos/melo-onepage.pdf" target="_blank" rel="noopener">单页简报</a></div></article>
+<article><div class="figure" id="bars"></div><small>03　/　NATURE　·　统计复算</small><h3>分析单位会怎样影响 P 值？</h3><p>从植物免疫论文的扩展图 9l 出发，看每行合计为 100 时，如何理解统计差异。</p>
+<div class="links"><a href="demos/nature-slides.html" target="_blank" rel="noopener">打开演示 ↗</a><a href="demos/nature-onepage.pdf" target="_blank" rel="noopener">单页简报</a></div></article>
+</div></section>
+<section class="help"><h2>使用说明</h2>
+<details><summary>可以导入哪些文件？</summary><p>一次选一篇 PDF、一份 CSV、TSV、JSON 对象数组或 XLSX 表格，或两张 PNG、JPEG、WebP 图片。支持直接拖放。PDF 检查前 60 页的可提取文本和部分内嵌位图。表格首行为列名，Excel 可切换前 12 张工作表，最多处理 1 万行、前 60 列。单文件上限为 48 MiB。</p></details>
+<details><summary>浏览器版与本机完整版有什么区别？</summary><p>在线版提供常见统计量复算、数据分布及重复序列筛查、整图比对。课堂演示展示本机完整版生成的历史结果。联网检索原文、跨论文与专利的局部条带搜索、OCR、GEO 及期刊作图表联合核查请使用<a href="https://github.com/HangLee21/Paper-Check#在自己的电脑上运行">本机完整版 ↗</a>。</p></details>
+<details><summary>如何解释筛查结果？</summary><p>同一对照、重复测量、取整、仪器精度和统计假设都可能解释异常。优先回到原图、原始记录和方法部分核对。工具不评判作者意图。图形封面为示意，分析区图表使用实际输入值。</p></details>
+</section></main>
+<footer class="wrap"><span>PaperCheck　 /　 数据质量分析课程作品</span><a href="https://github.com/HangLee21/Paper-Check/blob/main/docs/guide.md">算法说明 ↗</a></footer>
+<dialog id="film"><div><b>工作台演示　·　01:36</b><button id="close">关闭 ×</button></div><video controls playsinline preload="none" poster="cover.png" src="demo.mp4"></video><a href="demo.mp4" download>下载 MP4</a></dialog>
+</body></html>

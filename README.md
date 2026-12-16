@@ -1,5 +1,7 @@
 # PaperCheck · 论文数据核查工作台
 
+**[打开在线工作台 · 免安装](https://hanglee21.github.io/Paper-Check/)**　／　[课堂案例](https://hanglee21.github.io/Paper-Check/#examples)
+
 两组实验为什么会出现连续五个完全相同的数？用图注里的方法，能复算出图中的 P 值吗？PaperCheck 把这些问题定位到论文页码、图像区域和工作表单元格，让读者可以自己核对。
 
 [![PaperCheck 数据质量分析课程作品，点击获取 96 秒演示](docs/cover.png)](https://raw.githubusercontent.com/HangLee21/Paper-Check/main/docs/demo.mp4)
@@ -7,6 +9,8 @@
 **[观看或下载演示视频 · 1 分 36 秒](https://raw.githubusercontent.com/HangLee21/Paper-Check/main/docs/demo.mp4)**　／　[下载项目 ZIP](https://github.com/HangLee21/Paper-Check/archive/refs/heads/main.zip)　／　[使用与算法说明](docs/guide.md)
 
 ## 课堂上直接看
+
+打开[在线工作台](https://hanglee21.github.io/Paper-Check/)，点击「试用真实数据」即可重算图 5e 的重复数列。也可以用自己的 PDF、CSV、TSV、JSON、XLSX 或两张图片。在线版在当前浏览器中处理文件，可打印或保存结果。原文联网检索、跨文件局部条带搜索、OCR 与期刊附表联合核查请使用下方的本机完整版。
 
 无需安装 Python。点击单页简报即可在 GitHub 预览。现场网络不稳定时，提前下载 ZIP 并解压，双击 `docs/demo.mp4` 或 `static/demos/` 中的 HTML。演示可离线播放，用 **← →** 翻页，在第二页用 **↑ ↓** 切换线索。
 
@@ -50,7 +54,7 @@ python -m unittest discover -s tests
 node tests/postcheck.test.js
 ```
 
-第二条命令运行可选的 JavaScript 测试。依赖本地作者稿、XML 或期刊工作簿的测试会在缺少材料时跳过。前端开发可在 `frontend/` 下执行 `npm ci` 和 `npm run build`。
+第二条命令运行可选的 JavaScript 测试。浏览器版由 GitHub Pages 发布 main 分支的 `docs/` 目录。[在线版维护说明](docs/web.md) 记录了依赖、分析范围与本地预览步骤。依赖本地作者稿、XML 或期刊工作簿的测试会在缺少材料时跳过。前端开发可在 `frontend/` 下执行 `npm ci` 和 `npm run build`。
 
 [跨文件图像检索验证](evaluation/验证说明.md) · [两篇案例进阶筛查](evaluation/两篇案例进阶筛查.md) · [检索模型来源及许可](models/NOTICE.md) · [前端第三方许可](static/THIRD-PARTY.txt)
 
